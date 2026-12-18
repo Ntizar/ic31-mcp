@@ -1,0 +1,543 @@
+### TABLA (sin caption) — ? (pag 7, 33 filas)
+  | CAPÍTULO 1 INTRODUCCIÓN Y OB | 7
+  | 1.1 INTRODUCCIÓN............ | 7
+  | 1.2 OBJETO Y ÁMBITO DE APLIC | 7
+  | CAPÍTULO 2 CARRETERAS: GENER | 9
+  | 2.1 DENOMINACIÓN DE LAS CARR | 9
+  | 2.2 CLASES Y TRAMOS DE CARRE | 11
+  | ... (27 filas mas)
+
+### TABLA (sin caption) — ? (pag 8, 39 filas)
+  | 4.4 CURVAS DE ACUERDO....... | 37
+  | 4.4.1 FUNCIONES Y UTILIZACIÓ | 37
+  | 4.4.2 FORMA Y CARACTERÍSTICA | 38
+  | 4.4.3 PARÁMETRO Y LONGITUD M | 39
+  | 4.4.3.1 Limitación de la var | 
+  | horizontal.................. | 40
+  | ... (33 filas mas)
+
+### TABLA (sin caption) — ? (pag 9, 40 filas)
+  | 7.3.4 | PENDIENTES TRANSVERSALES EN  | 80
+  | 7.3.5 | SOBREANCHO EN CURVAS........ | 80
+  | 7.3.6 | DESMONTES, RELLENOS, CUNETAS | 81
+  | 7.3.7 | ALTURA LIBRE................ | 81
+  | 7.4 SECCIONES TRANSVERSALES  |  | 82
+  | 7.4.1 | TÚNELES, SOTERRAMIENTOS Y CU | 82
+  | ... (34 filas mas)
+
+### TABLA (sin caption) — ? (pag 10, 41 filas)
+  | 8.9.1 | PLATAFORMAS Y CARRILES PARA  | 
+  |  | COLECTIVO (BUS)............. | 121
+  |  | 8.9.1.1 Definición y tipos.. | 121
+  |  | 8.9.1.2 Criterios de implant | 122
+  |  | 8.9.1.3 Secciones transversa | 124
+  | 8.9.2 | PLATAFORMAS PARA VEHÍCULOS D | 
+  | ... (35 filas mas)
+
+### TABLA (sin caption) — ? (pag 11, 42 filas)
+  | 9.5 ACCESOS DIRECTOS EN CARR |  | 
+  | SERVICIO.................... |  | 166
+  | 9.5.1 | ACCESOS EN CARRETERAS CONVEN | 167
+  |  | 9.5.1.1 Accesos de instalaci | 167
+  |  | 9.5.1.2 Accesos de explotaci | 
+  |  | económicas que generen impor | 168
+  | ... (36 filas mas)
+
+### TABLA (sin caption) — ? (pag 12, 16 filas)
+  | 10.7 | ENLACES..................... | 191
+  |  | 10.7.1 GENERALIDADES........ | 191
+  |  | 10.7.2 RAMALES DE ENLACE.... | 192
+  |  | 10.7.3 VELOCIDAD DE PROYECTO | 192
+  |  | 10.7.4 VARIACIÓN DE LA VELOC | 193
+  |  | 10.7.5 CONEXIÓN DE LOS RAMAL | 
+  | ... (10 filas mas)
+
+### TABLA 2.1 — DEFINICIONES DE AUTOPISTA, AUTOVÍA, CARRETERA MULTICARRIL (pag 16, 7 filas)
+  | CLASE DE
+CARRETERA | AUTOPISTA | AUTOVÍA | CARRETERA
+MULTICARRIL | CARRETERA
+CONVENCIONAL
+  | Condición inicial | Carretera que está especialm |  |  | Carretera que
+no reúne las
+c
+  | Condición a) | Para cada sentido de circula |  |  | 
+  | Condición b) | Las calzadas estarán separad |  |  | 
+  | Condición c) | Los cruces con cualquier otr |  | Los cruces con
+cualquier otr | 
+  | Condición d) | Sin accesos.
+Las propiedades | Con acceso limitado.
+Las pro |  | 
+  | ... (1 filas mas)
+
+### TABLA 3.1 — COEFICIENTE DE ROZAMIENTO LONGITUDINAL MOVILIZADO (fl) (pag 27, 2 filas)
+  | V (km/h) | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140
+  | f
+l | 0,432 | 0,411 | 0,390 | 0,369 | 0,348 | 0,334 | 0,320 | 0,306 | 0,291 | 0,277 | 0,263
+
+### TABLA 3.2 — Vp (km/h) (pag 30, 2 filas)
+  | V (km/h)
+p | 40 | 50 | 60 | 70 | 80 | 90 | 100
+  | D (m)
+a1 | 50 | 75 | 100 | 130 | 165 | 205 | 250
+
+### TABLA 3.2 — Vp (km/h) (pag 30, 2 filas)
+  | V (km/h)
+p | 40 | 50 | 60 | 70 | 80 | 90 | 100
+  | D (m)
+a2 | 150 | 180 | 220 | 260 | 300 | 340 | 400
+
+### TABLA (sin caption) — ? (pag 31, 2 filas)
+  | V (km/h)
+p | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140
+  | D (m)
+d | 110 | 140 | 170 | 195 | 225 | 250 | 280 | 305 | 335 | 365 | 390
+
+### TABLA 3.5 — TIPO DE INTERSECCIÓN (pag 34, 4 filas)
+  | TIPO DE INTERSECCIÓN | DEMORA (s/veh)
+  | Interurbana | 60
+  | Periurbana | 120
+  | Con una IMD de giro < 10 veh | 180
+
+### TABLA 4.1 — LONGITUDES MÍNIMA Y MÁXIMA RECOMENDABLES EN ALINEACIONES RECTAS (pag 39, 12 filas)
+  | V
+p
+(km/h) | L
+min,s
+(m) | L
+min,o
+(m) | L
+max
+(m)
+  | 140 | 195 | 389 | 2 338
+  | 130 | 181 | 361 | 2 171
+  | 120 | 167 | 333 | 2 004
+  | 110 | 153 | 306 | 1 837
+  | 100 | 139 | 278 | 1 670
+  | ... (6 filas mas)
+
+### TABLA 4.2 — VELOCIDAD DE PROYECTO (Vp) (pag 40, 9 filas)
+  | VELOCIDAD DE PROYECTO (V)
+p
+ | MÁXIMA LONGITUD DE UNA ALINE
+  | 140, 130, 120, 110 y 100 | 400
+  | 90 | 300
+  | 80 | 230
+  | 70 | 175
+  | 60 | 85
+  | ... (3 filas mas)
+
+### TABLA 4.3 — COEFICIENTE DE ROZAMIENTO TRANSVERSAL MÁXIMO MOVILIZADO (ft MAX) (pag 41, 2 filas)
+  | V (km/h)
+e | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140
+  | f
+t MAX | 0,180 | 0,166 | 0,151 | 0,137 | 0,122 | 0,113 | 0,104 | 0,096 | 0,087 | 0,078 | 0,069
+
+### TABLA 4.4 — RELACIÓN VELOCIDAD DE PROYECTO - RADIO MÍNIMO - PERALTE MÁXIMO (pag 42, 14 filas)
+  | VELOCIDAD DE
+PROYECTO
+(V)
+p
+ | GRUPO 1 |  | GRUPO 2 |  | GRUPO 3 | 
+  |  | A-140 Y A-130 |  | A-120, A-110, A-100,
+A-90, A |  | C-90, C-80, C-70,
+C-60, C-50 | 
+  |  | RADIO
+MÍNIMO
+(m) | PERALTE
+MÁXIMO
+(%) | RADIO
+MÍNIMO
+(m) | PERALTE
+MÁXIMO
+(%) | RADIO
+MÍNIMO
+(m) | PERALTE
+MÁXIMO
+(%)
+  | 140 | 1 050 | 8,00 | -- | -- | -- | --
+  | 130 | 850 | 8,00 | -- | -- | -- | --
+  | 120 | -- | -- | 700 | 8,00 | -- | --
+  | ... (8 filas mas)
+
+### TABLA 4.5 — GRUPO (pag 43, 13 filas)
+  | GRUPO | DENOMINACIÓN | RADIO
+(m) | PERALTE
+(%)
+  | 1 | Autopistas y autovías
+A-140  | 850 ≤ R ≤ 1 050 | 8
+  |  |  | 1 050 ≤ R ≤ 5 000 | 8 - 7,96∙(1 - 1 050/R)1,2
+  |  |  | 5 000 ≤ R < 7 500 | 2
+  |  |  | 7 500 ≤ R | Bombeo
+  | 2 | Autopistas y autovías
+A-120, | 250 ≤ R ≤ 700 | 8
+  | ... (7 filas mas)
+
+### TABLA 4.6 — Ve e (km/h) (pag 46, 3 filas)
+  | V (km/h)
+e | V < 80
+e | 80 ≤ V < 100
+e | 100 ≤ V < 120
+e | V ≥ 120
+e
+  | J (m/s3) | 0,5 | 0,4 | 0,4 | 0,4
+  | J (m/s3)
+máx | 0,7 | 0,6 | 0,5 | 0,4
+
+### TABLA 4.7 — RELACIÓN ENTRE RADIOS DE CURVAS CIRCULARES CONSECUTIVAS SIN RECTA (pag 53, 5 filas)
+  | R
+(m) | R’
+(m)
+  | 50 – 450 | 50 127
+ R + 7,8 f R' <  R 
+  | 450 – 700 | 40 110
+ R + 166,7 f R' <  
+  | 700 – 1 800 | 40
+R' v  R + 166,7
+135
+  | > 1 800 | R' v 700
+
+### TABLA 5.1 — VELOCIDAD DE PROYECTO (Vp) (pag 64, 3 filas)
+  | VELOCIDAD DE PROYECTO (V)
+p
+ | RAMPA / PENDIENTE MÁXIMA
+(%)
+  | 140, 130, 120, 110 y 100 | 4
+  | 90 y 80 | 5
+
+### TABLA 5.1 — VELOCIDAD DE PROYECTO (Vp) (pag 64, 5 filas)
+  | VELOCIDAD DE
+PROYECTO (V)
+p
+ | INCLINACIÓN
+MÁXIMA
+(%) | INCLINACIÓN
+EXCEPCIONAL
+(%)
+  | 100 | 4 | 5
+  | 90 y 80 | 5 | 7
+  | 70 y 60 | 6 | 8
+  | 50 y 40 | 7 | 10
+
+### TABLA 5.3 — PARÁMETROS MÍNIMOS DE LOS ACUERDOS VERTICALES PARA DISPONER DE (pag 68, 16 filas)
+  | GRUPO | VELOCIDAD DE
+PROYECTO
+(V)
+P
+ | ACUERDOS CONVEXOS |  | ACUERDOS CÓNCAVOS | 
+  |  |  | K (m)
+V
+PARADA | K (m)
+V
+ADELANTAMIENTO | K (m)
+V
+PARADA | K (m)
+V
+ADELANTAMIENTO
+  | 1 | 140 | 22 000 | -- | 10 300 | --
+  |  | 130 | 16 000 | -- | 8 600 | --
+  | 2 | 120 | 11 000 | -- | 7 100 | --
+  |  | 110 | 7 600 | -- | 5 900 | --
+  | ... (10 filas mas)
+
+### TABLA 7.1 — DIMENSIONES DE LA SECCIÓN TRANSVERSAL (pag 84, 29 filas)
+  | CLASE DE
+CARRETERA | VELOCIDAD
+DE PROYECTO
+(V)
+p
+ | ANCHO (m) |  |  |  | NIVEL DE
+SERVICIO
+MÍNIMO EN
+
+  |  |  | CARRILES | ARCENES |  | BERMAS
+(MÍNIMO) | 
+  |  |  |  | INTERIOR /
+IZQUIERDO | EXTERIOR /
+DERECHO |  | 
+  | Autopista y
+autovía | 140, 130 y 120 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | C
+  |  | 110 y 100 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | D
+  |  | 90 y 80 | 3,50 | 1,00 | 2,50 | 1,00 | D
+  | ... (23 filas mas)
+
+### TABLA 7.2 — CLASE DE CARRETERA (pag 91, 16 filas)
+  | CLASE DE CARRETERA |  | SECCIÓN DE LA PLATAFORMA (m) | 
+  |  |  | FUERA DE LOS TÚNELES,
+SOTERR | EN LOS TÚNELES,
+SOTERRAMIENT
+  | CALZADAS SEPARADAS | 2 Carriles por calzada sin
+p | 1,0/2x3,5/2,5=10,50 | 1,0/2x3,5/2,5=10,50
+Excepció
+  |  | 2 Carriles por calzada con
+p | 1,0/2x3,5/2,5=10,50
+1,0/3x3, | 1,0/2x3,5/2,5/2,0=12,50
+1,0/
+  |  | 3 Carriles por calzada sin
+p | 1,0/3x3,5/2,5=14,00 | 1,0/3x3,5/1,0=12,50
+  |  | 3 Carriles por calzada con
+p | 1,0/3x3,5/2,5=14,00
+1,0/4x3, | 1,0/3x3,5/2,5/2,0=16,00
+1,0/
+  | ... (10 filas mas)
+
+### TABLA 7.3 — CLASE DE CARRETERA (pag 94, 16 filas)
+  | CLASE DE CARRETERA |  | SECCIÓN DE LA PLATAFORMA (m) | 
+  |  |  | FUERA DE LAS OBRAS
+DE PASO | EN LAS OBRAS DE PASO
+(*)
+  | CALZADAS SEPARADAS | 2 Carriles por calzada sin
+p | 1,0/2x3,5/2,5=10,50 | 1,0/2x3,5/2,5=10,50
+  |  | 2 Carriles por calzada con
+p | 1,0/2x3,5/2,5=10,50
+1,0/3x3, | 1,0/2x3,5/2,5/2,0=12,50
+1,0/
+  |  | 3 Carriles por calzada sin
+p | 1,0/3x3,5/2,5=14,00 | 1,0/3x3,5/1,0=12,50
+  |  | 3 Carriles por calzada con
+p | 1,0/3x3,5/2,5=14,00
+1,0/4x3, | 1,0/3x3,5/2,5/2,0=16,00
+1,0/
+  | ... (10 filas mas)
+
+### TABLA 8.1 — LONGITUD (m) DE LAS CUÑAS DE TRANSICIÓN (pag 105, 11 filas)
+  | VELOCIDAD DE PROYECTO (V)
+p
+ | LONGITUD DE LAS CUÑAS DE
+TRA
+  | 140 y 130 | V (km/h) + 10
+p
+  | 120 | 135
+  | 110 | 130
+  | 100 | 125
+  | 90 | 115
+  | ... (5 filas mas)
+
+### TABLA 8.2 — LONGITUDES (L) DE LOS CARRILES DE CAMBIO DE VELOCIDAD (m) (pag 107, 49 filas)
+  | INCLINACIÓN DE LA RASANTE: - |  |  |  |  |  |  | 
+  |  |  | Velocidad final (km/h) |  |  |  |  | 
+  |  |  | 40 | 60 | 80 | 100 | 120 | 140
+  | Velocidad inicial (km/h) | 40 | 20 | 35 | 85 | 175 | 320 | 615
+  |  | 60 | 40 | 30 | 50 | 135 | 285 | 580
+  |  | 80 | 95 | 55 | 40 | 85 | 235 | 530
+  | ... (43 filas mas)
+
+### TABLA 8.3 — LONGITUD (m) DE CUÑAS DE CAMBIO DE VELOCIDAD (pag 109, 8 filas)
+  | VELOCIDAD DE
+PROYECTO (V)
+P
+ | LONGITUD DE LAS CUÑAS DE
+ACE
+  | 100 | 125
+  | 90 | 115
+  | 80 | 100
+  | 70 | 80
+  | 60 | 60
+  | ... (2 filas mas)
+
+### TABLA 8.4 — LONGITUD DEL LECHO DE FRENADO (pag 138, 7 filas)
+  | VELOCIDAD DE ENTRADA AL LECH | LONGITUD (L) DEL LECHO DE
+FR
+  | 120 | 165
+  | 100 | 115
+  | 85 | 85
+  | 70 | 60
+  | 60 | 45
+  | ... (1 filas mas)
+
+### TABLA 9.1 — ELEMENTOS BÁSICOS PARA MATERIALIZAR MOVIMIENTOS DE ENTRADA Y SALIDA (pag 146, 8 filas)
+  | ACCESOS | EDIFICACIONES RESIDENCIALES  | NO PERMITIDOS | NO PERMITIDOS | NO PERMITIDOS |  |  |  | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO
+  |  | CAMINOS AGRÍCOLAS | NO PERMITIDOS | NO PERMITIDOS | NO PERMITIDOS |  |  |  | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA REDUCIDA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO
+  |  | EXPLOTACIONES DONDE SE DESAR | NO PERMITIDOS | NO PERMITIDOS | NO PERMITIDOS |  |  |  | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CUÑA | CARRIL | CARRIL | CUÑA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CARRIL | CUÑA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO
+  |  | INSTALACIONES DE SERVICIO | NO PERMITIDOS | NO PERMITIDOS | NO PERMITIDOS |  |  |  | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CUÑA | CARRIL | CARRIL | CUÑA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CARRIL | CUÑA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | ENVOLVENTE DE GIRO | ENVOLVENTE DE GIRO
+  | CONEXIONES |  | CARRIL | CARRIL | CARRIL | CARRIL | CUÑA | CUÑA REDUCIDA | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CARRIL | CUÑA | CARRIL | CARRIL | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA | CARRIL | CARRIL | CARRIL | CUÑA | CARRIL | CUÑA | CUÑA | CUÑA REDUCIDA | CUÑA REDUCIDA
+  | IMD EN EL AÑO HORIZONTE |  | CUALQUIERA | CUALQUIERA | CUALQUIERA | CUALQUIERA | CUALQUIERA | CUALQUIERA | IMD ≥ 5000 | 5000 > IMD ≥ 3000 | 3000 > IMD ≥ 1500 | IMD < 1500 | IMD ≥ 5000 | 5000 > IMD ≥ 3000 | 3000 > IMD ≥ 1500 | IMD < 1500 | IMD ≥ 5000 | 5000 > IMD ≥ 3000 | 3000 > IMD ≥ 1500 | IMD < 1500 | CUALQUIERA | IMD ≥ 5000 | 5000 > IMD ≥ 3000 | 3000 > IMD ≥ 1500 | IMD < 1500 | IMD ≥ 5000 | 5000 > IMD ≥ 3000 | 3000 > IMD ≥ 1500 | IMD < 1500 | CUALQUIERA
+  | ... (2 filas mas)
+
+### TABLA 9.2 — MANIOBRAS DE GIRO A LA IZQUIERDA EN CARRETERAS CONVENCIONALES (pag 148, 7 filas)
+  | IMD | VELOCIDAD DE PROYECTO (V) DE |  | 
+  |  | 100, 90 y 80 | 70 y 60 | 50 y 40
+  | IMD ≥ 5 000 | No se permitirán las maniobr |  | 
+  | 5 000 > IMD ≥ 3 000 | Se dispondrán carriles
+centr | Se dispondrán carriles
+centr | Se dispondrán carriles
+centr
+  | 3 000 > IMD ≥ 1 000 |  | Se dispondrá carril
+central, | Se dispondrá carril
+central,
+  | IMD < 1 000 | Se dispondrán carriles
+centr | Se permitirán las maniobras  | 
+  | ... (1 filas mas)
+
+### TABLA 9.2 — MANIOBRAS DE GIRO A LA IZQUIERDA EN CARRETERAS CONVENCIONALES (pag 148, 4 filas)
+  | Nota 1. En los accesos a ca | 
+  |  | centrales de almacenamiento 
+  |  | velocidad o de cuñas reducid
+  | Nota 2. Para velocidades de | 
+
+### TABLA 9.3 — DISTANCIAS MÍNIMAS ENTRE CONEXIONES CON CARRETERAS CONVENCIONALES EN (pag 167, 9 filas)
+  | CLASE DE CARRETERA
+CONVENCIO | IMD EN EL AÑO
+HORIZONTE | DISTANCIA MÍNIMA (m) |  | 
+  |  |  | A | B | C
+  | C-100 | ≥ 5 000 | 1 200 | 250 | 1 000
+  |  | < 5 000 | 500 | 125 | 500
+  | C-90 y C-80 | ≥ 5 000 | 1 200 | 250 | 1 000
+  |  | 5 000 > IMD ≥ 1 500 | 500 | 125 | 500
+  | ... (3 filas mas)
+
+### TABLA 9.4 — VELOCIDAD DE PROYECTO (VP) (pag 176, 4 filas)
+  | VELOCIDAD DE PROYECTO (V)
+P
+ | LONGITUD / DISTANCIA MÍNIMA
+
+  | 140, 130, 120, 110, 100, 90  | 250
+  | 70 y 60 | 125
+  | 50 y 40 | 75
+
+### TABLA 10.1 — VEHÍCULOS PATRÓN CARACTERÍSTICOS EN NUDOS (EXCEPTO EN GLORIETAS) (pag 180, 8 filas)
+  | CIRCUNSTANCIAS DE LA EXPLOTA |  | ORDINARIAS
+  | AUTOPISTAS Y
+AUTOVÍAS | Enlaces entre autopistas y/o | Tren de carretera
+  |  | Enlaces en autopistas y/o au | 
+  |  | Intersecciones que forman pa | Vehículo articulado
+  | CARRETERAS
+CONVENCIONALES
+Y  | Enlaces | Vehículo articulado
+  |  | Intersecciones en C-100, C-9 | Vehículo articulado
+  | ... (2 filas mas)
+
+### TABLA 10.1 — VEHÍCULOS PATRÓN CARACTERÍSTICOS EN NUDOS (EXCEPTO EN GLORIETAS) (pag 180, 7 filas)
+  | CIRCUNSTANCIAS DE LA EXPLOTA |  |  | ORDINARIAS
+  | CALZADA
+ANULAR DE
+UN CARRIL
+ | Inexistencia de vehículos pe |  | Furgón
+  |  | Proporción significativa de  |  | Vehículo articulado
+  |  | Proporción significativa de  |  | Autobús rígido
+  | CALZADA
+ANULAR DE
+DOS
+CARRIL | Inexistencia de vehículos pe |  | 2 turismos simultáneamente
+  |  | Intensidad
+significativa de
+ | Inexistencia de autobuses
+(S | Vehículo articulado + turism
+  | ... (1 filas mas)
+
+### TABLA 10.3 — PERALTE EN VÍAS DE GIRO CANALIZADAS (pag 187, 4 filas)
+  | RADIO
+(m) | PERALTE
+(%)
+  | R ≤ 30 | 2
+  | 30 < R < 50 | R−22
+4
+  | R ≥ 50 | 7
+
+### TABLA 10.4 — ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE UN CARRIL (pag 195, 10 filas)
+  | DIÁMETRO EXTERIOR (m)
+DE LA  | ANCHO
+(m)
+  | 28 | 8,0
+  | 32 | 7,2
+  | 36 | 6,7
+  | 40 | 6,3
+  | 44 | 6,0
+  | ... (4 filas mas)
+
+### TABLA 10.5 — ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE DOS CARRILES (pag 196, 12 filas)
+  | DIÁMETRO EXTERIOR (m)
+DE LA  | ANCHO (m) |  | 
+  |  | HIPÓTESIS DE PASO (TABLA 10. |  | 
+  |  | SITUACIÓN II | SITUACIÓN III | SITUACIÓN IV
+  | 28 | 8,0 | 9,6 | 12,6
+  | 32 | 7,7 | 9,1 | 11,1
+  | 36 | 7,5 | 8,7 | 10,4
+  | ... (6 filas mas)
+
+### TABLA 10.8 — TIPO DE RAMAL DE ENLACE (pag 199, 9 filas)
+  | TIPO DE RAMAL DE ENLACE | VELOCIDAD DE PROYECTO (V) MÍ | 
+  |  | TRAMOS INTERURBANOS Y
+PERIUR | TRAMOS URBANOS
+  | Lazo | 50 | 40
+  | Directo a derechas | 60 | 50
+  | Asa interior | 60 | 50
+  | Semidirecto | 60 | 50
+  | ... (3 filas mas)
+
+### TABLA (sin caption) — ? (pag 218, 38 filas)
+  | FACTORES |  | PORCENTAJE DE TRAMOS DE PROH |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  |  |  | 20 % |  |  |  | 40 % |  |  |  | 60 % |  |  |  | 80 % |  |  | 
+  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  | 
+  | K | D | B | C | D | E | B | C | D | E | B | C | D | E | B | C | D | E
+  | INCLINACIÓN DE LA RASANTE: - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  | 0,08 | 0,50 | 6 | 9 | 15 | 32 | 4 | 8 | 14 | 32 | 4 | 7 | 13 | 32 | 3 | 7 | 13 | 32
+  | ... (32 filas mas)
+
+### TABLA (sin caption) — ? (pag 219, 46 filas)
+  | FACTORES |  | PORCENTAJE DE VEHÍCULOS PESA |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  |  |  | 5 % |  |  |  | 10 % |  |  |  | 15 % |  |  |  | 20 % |  |  | 
+  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  | 
+  | K | D | B | C | D | E | B | C | D | E | B | C | D | E | B | C | D | E
+  | INCLINACIÓN DE LA RASANTE: - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  | 0,08 | 0,50 | 48 | 69 | 88 | 96 | 46 | 66 | 84 | 92 | 44 | 63 | 80 | 88 | 42 | 60 | 77 | 84
+  | ... (40 filas mas)
+
+### TABLA (sin caption) — ? (pag 220, 46 filas)
+  | FACTORES |  | PORCENTAJE DE VEHÍCULOS PESA |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  |  |  | 5 % |  |  |  | 10 % |  |  |  | 15 % |  |  |  | 20 % |  |  | 
+  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  |  | NIVELES DE
+SERVICIO |  |  | 
+  | K | D | B | C | D | E | B | C | D | E | B | C | D | E | B | C | D | E
+  | INCLINACIÓN DE LA RASANTE: - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+  | 0,08 | 0,50 | 60 | 80 | 96 | 109 | 57 | 77 | 92 | 104 | 55 | 73 | 88 | 99 | 53 | 70 | 84 | 95
+  | ... (40 filas mas)
+
+### TABLA (sin caption) — ? (pag 223, 3 filas)
+  | VEHÍCULO | POTENCIA
+(CV) | P/H
+(kg/kW) | ÁREA FRONTAL
+(m2) | C
+d
+  | Ligero | 85 | 20 | 2,5 | 0,4
+  | Pesado | 450 | 120 | 10 | 1,1
+
+### TABLA (sin caption) — ? (pag 226, 11 filas)
+  | TREN DE CARRETERA | REMOLQUE47 | 2,55 | 7,25 | 18,75 | 4,04 | -- | -- | -- | 6,70 | 1,30 | 2,95 | 1,40 / 5,30
+  |  | CAMIÓN | 2,45 | 10,50 |  | 2,79 / 4,04 | 1,40 | 5,00 | 1,40 |  | -- | -- | 
+  | CAMIÓN ARTICULADO | SEMIRRE- MOLQUE46 | 2,55 | 13,60 | 16,50 | 4,04 | -- | -- | 5,65 | 1,30 | 1,30 | 2,95 | 3,20 / 0,70
+  |  | TRACTORA | 2,44 | 6,30 |  | 2,79 | 1,40 | 3,90 |  | -- | -- | -- | 
+  | CAMIÓN LIGERO45 |  | 2,45 / 2,5548 | 10,55 |  | 2,79 / 4,04 | 1,40 | 6,25 | -- | -- | -- | 2,90 | --
+  | AUTOBÚS ARTICULADO |  | 2,55 | 18,75 |  | 3,21 | 2,75 | 6,15 | 7,20 | -- | -- | 2,65 | 2,00 / 5,20
+  | ... (5 filas mas)
+
+### TABLA (sin caption) — ? (pag 234, 11 filas)
+  | RADIO | TIPO DE ENTORNO |  | CONDICIÓN
+  | R
+3 | Urbano |  | V < 45 km/h
+3
+o, alternativa
+  | R y R
+1 2 | Urbano | 1 carril | V < V + 20 km/h
+1 2
+  |  |  | 2 carriles | V < V + 20 km/h
+1 2
+y
+V > V 
+  |  | Interurbano | 1 carril | V < V + 15 km/h
+1 2
+  |  |  | 2 carriles | V < V + 15 km/h
+1 2
+y
+V > V 
+  | ... (5 filas mas)

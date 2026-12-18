@@ -1,0 +1,242 @@
+### TABLA 3.1 — COEFICIENTE DE ROZAMIENTO LONGITUDINAL MOVILIZADO (fl) (pag 27)
+  | V (km/h) | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140
+  | f l | 0,432 | 0,411 | 0,390 | 0,369 | 0,348 | 0,334 | 0,320 | 0,306 | 0,291 | 0,277 | 0,263
+
+### TABLA 3.2 — Vp (km/h) (pag 30)
+  | V (km/h) p | 40 | 50 | 60 | 70 | 80 | 90 | 100
+  | D (m) a1 | 50 | 75 | 100 | 130 | 165 | 205 | 250
+
+### TABLA 3.2 — Vp (km/h) (pag 30)
+  | V (km/h) p | 40 | 50 | 60 | 70 | 80 | 90 | 100
+  | D (m) a2 | 150 | 180 | 220 | 260 | 300 | 340 | 400
+
+### TABLA 3.5 — TIPO DE INTERSECCIÓN (pag 34)
+  | TIPO DE INTERSECCIÓN | DEMORA (s/veh)
+  | Interurbana | 60
+  | Periurbana | 120
+  | Con una IMD de giro < 10 vehículos/día | 180
+
+### TABLA 4.1 — LONGITUDES MÍNIMA Y MÁXIMA RECOMENDABLES EN ALINEACIONES RECTAS (pag 39)
+  | V p (km/h) | L min,s (m) | L min,o (m) | L max (m)
+  | 140 | 195 | 389 | 2 338
+  | 130 | 181 | 361 | 2 171
+  | 120 | 167 | 333 | 2 004
+  | 110 | 153 | 306 | 1 837
+  | 100 | 139 | 278 | 1 670
+  | 90 | 125 | 250 | 1 503
+  | 80 | 111 | 222 | 1 336
+  | 70 | 97 | 194 | 1 169
+  | 60 | 83 | 167 | 1 002
+  | 50 | 69 | 139 | 835
+  | 40 | 56 | 111 | 668
+
+### TABLA 4.2 — VELOCIDAD DE PROYECTO (Vp) (pag 40)
+  | VELOCIDAD DE PROYECTO (V) p DEL TRAMO (km/h) | MÁXIMA LONGITUD DE UNA ALINEACIÓN RECTA PARA SER CONSIDERADA DE LONGITUD LIMITADA (m)
+  | 140, 130, 120, 110 y 100 | 400
+  | 90 | 300
+  | 80 | 230
+  | 70 | 175
+  | 60 | 85
+  | 50 | 50 (*)
+  | 40 | 30 (*)
+  | (*) Este valor es inferior a (L ) recomendado en la Tabla 4.1. min,s | 
+
+### TABLA 4.3 — COEFICIENTE DE ROZAMIENTO TRANSVERSAL MÁXIMO MOVILIZADO (ft MAX) (pag 41)
+  | V (km/h) e | 40 | 50 | 60 | 70 | 80 | 90 | 100 | 110 | 120 | 130 | 140
+  | f t MAX | 0,180 | 0,166 | 0,151 | 0,137 | 0,122 | 0,113 | 0,104 | 0,096 | 0,087 | 0,078 | 0,069
+
+### TABLA 4.4 — RELACIÓN VELOCIDAD DE PROYECTO - RADIO MÍNIMO - PERALTE MÁXIMO (pag 42)
+  | VELOCIDAD DE PROYECTO (V) p (km/h) | GRUPO 1 |  | GRUPO 2 |  | GRUPO 3 | 
+  |  | A-140 Y A-130 |  | A-120, A-110, A-100, A-90, A-80 Y C-100 |  | C-90, C-80, C-70, C-60, C-50 Y C-40 | 
+  |  | RADIO MÍNIMO (m) | PERALTE MÁXIMO (%) | RADIO MÍNIMO (m) | PERALTE MÁXIMO (%) | RADIO MÍNIMO (m) | PERALTE MÁXIMO (%)
+  | 140 | 1 050 | 8,00 | -- | -- | -- | --
+  | 130 | 850 | 8,00 | -- | -- | -- | --
+  | 120 | -- | -- | 700 | 8,00 | -- | --
+  | 110 | -- | -- | 550 | 8,00 | -- | --
+  | 100 | -- | -- | 450 | 8,00 | -- | --
+  | 90 | -- | -- | 350 | 8,00 | 350 | 7,00
+  | 80 | -- | -- | 250 | 8,00 | 265 | 7,00
+  | 70 | -- | -- | -- | -- | 190 | 7,00
+  | 60 | -- | -- | -- | -- | 130 | 7,00
+  | 50 | -- | -- | -- | -- | 85 | 7,00
+  | 40 | -- | -- | -- | -- | 50 | 7,00
+
+### TABLA 4.5 — GRUPO (pag 43)
+  | GRUPO | DENOMINACIÓN | RADIO (m) | PERALTE (%)
+  | 1 | Autopistas y autovías A-140 y A-130 | 850 ≤ R ≤ 1 050 | 8
+  |  |  | 1 050 ≤ R ≤ 5 000 | 8 - 7,96∙(1 - 1 050/R)1,2
+  |  |  | 5 000 ≤ R < 7 500 | 2
+  |  |  | 7 500 ≤ R | Bombeo
+  | 2 | Autopistas y autovías A-120, A-110, A-100, A-90 y A-80, carreteras multicarril C-100 y carreteras convencionales C-100 | 250 ≤ R ≤ 700 | 8
+  |  |  | 700 ≤ R ≤ 5 000 | 8 - 7,3∙(1 - 700/R)1,3
+  |  |  | 5 000 ≤ R < 7 500 | 2
+  |  |  | 7 500 ≤ R | Bombeo
+  | 3 | Carreteras multicarril C-90, C-80, C-70, C-60, C-50 y C-40 y carreteras convencionales C-90, C-80, C-70, C-60, C-50 y C-40 | 50 ≤ R ≤ 350 | 7
+  |  |  | 350 ≤ R ≤ 2 500 | 7 - 6,65∙(1 - 350/R)1,9
+  |  |  | 2 500 ≤ R < 3 500 | 2
+  |  |  | 3 500 ≤ R | Bombeo
+
+### TABLA 4.6 — Ve e (km/h) (pag 46)
+  | V (km/h) e | V < 80 e | 80 ≤ V < 100 e | 100 ≤ V < 120 e | V ≥ 120 e
+  | J (m/s3) | 0,5 | 0,4 | 0,4 | 0,4
+  | J (m/s3) máx | 0,7 | 0,6 | 0,5 | 0,4
+
+### TABLA 4.7 — RELACIÓN ENTRE RADIOS DE CURVAS CIRCULARES CONSECUTIVAS SIN RECTA (pag 53)
+  | R (m) | R’ (m)
+  | 50 – 450 | 50 127  R + 7,8 f R' <  R – 14,4 77 80
+  | 450 – 700 | 40 110  R + 166,7 f R' <  R – 1 280 135 25
+  | 700 – 1 800 | 40 R' v  R + 166,7 135
+  | > 1 800 | R' v 700
+
+### TABLA 5.1 — VELOCIDAD DE PROYECTO (Vp) (pag 64)
+  | VELOCIDAD DE PROYECTO (V) p (km/h) | RAMPA / PENDIENTE MÁXIMA (%)
+  | 140, 130, 120, 110 y 100 | 4
+  | 90 y 80 | 5
+
+### TABLA 5.1 — VELOCIDAD DE PROYECTO (Vp) (pag 64)
+  | VELOCIDAD DE PROYECTO (V) p (km/h) | INCLINACIÓN MÁXIMA (%) | INCLINACIÓN EXCEPCIONAL (%)
+  | 100 | 4 | 5
+  | 90 y 80 | 5 | 7
+  | 70 y 60 | 6 | 8
+  | 50 y 40 | 7 | 10
+
+### TABLA 5.3 — PARÁMETROS MÍNIMOS DE LOS ACUERDOS VERTICALES PARA DISPONER DE (pag 68)
+  | GRUPO | VELOCIDAD DE PROYECTO (V) P (km/h) | ACUERDOS CONVEXOS |  | ACUERDOS CÓNCAVOS | 
+  |  |  | K (m) V PARADA | K (m) V ADELANTAMIENTO | K (m) V PARADA | K (m) V ADELANTAMIENTO
+  | 1 | 140 | 22 000 | -- | 10 300 | --
+  |  | 130 | 16 000 | -- | 8 600 | --
+  | 2 | 120 | 11 000 | -- | 7 100 | --
+  |  | 110 | 7 600 | -- | 5 900 | --
+  |  | 100 | 5 200 | 7 100 | 4 800 | 7 800
+  |  | 90 | 3 500 | 4 800 | 3 800 | 6 500
+  |  | 80 | 2 300 | 3 100 | 3 000 | 5 400
+  | 3 | 90 | 3 500 | 4 800 | 3 800 | 6 500
+  |  | 80 | 2 300 | 3 100 | 3 000 | 5 400
+  |  | 70 | 1 400 | 2 000 | 2 300 | 4 400
+  |  | 60 | 800 | 1 200 | 1 650 | 3 600
+  |  | 50 | 450 | 650 | 1 160 | 3 000
+  |  | 40 | 250 | 300 | 760 | 2 400
+  | Nota 1: Los valores de K de esta Tabla se han obtenido para una altura del obstáculo h = 0,50 m. Para alturas inferiores, v 2 deberán calcularse los correspondientes valores mínimos de K. v Nota 2: Los valores de K en acuerdos cóncavos se han obtenido para condiciones nocturnas y alcance ilimitado de los v faros del vehículo, por lo que dado el limitado alcance real de los mismos, la adopción de dichos valores de K no v garantizará la visibilidad en horas nocturnas. |  |  |  |  | 
+
+### TABLA 7.1 — DIMENSIONES DE LA SECCIÓN TRANSVERSAL (pag 84)
+  | CLASE DE CARRETERA | VELOCIDAD DE PROYECTO (V) p (km/h) | ANCHO (m) |  |  |  | NIVEL DE SERVICIO MÍNIMO EN LA HORA DE PROYECTO DEL AÑO HORIZONTE
+  |  |  | CARRILES | ARCENES |  | BERMAS (MÍNIMO) | 
+  |  |  |  | INTERIOR / IZQUIERDO | EXTERIOR / DERECHO |  | 
+  | Autopista y autovía | 140, 130 y 120 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | C
+  |  | 110 y 100 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | D
+  |  | 90 y 80 | 3,50 | 1,00 | 2,50 | 1,00 | D
+  | Carretera multicarril | 100 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | D
+  |  | 90 y 80 | 3,50 | 1,00 | 2,50 | 1,00 | D
+  |  | 70 y 60 | 3,50 | 0,50 / 1,00 | 1,50 / 2,50 | 1,00 | E
+  |  | 50 y 40 | 3,25 a 3,50 | 0,50 / 1,00 | 1,00 / 1,50 | 0,50 | E
+  | Carretera convencional | 100 | 3,50 | 2,50 |  | 1,00 | D
+  |  | 90 y 80 | 3,50 | 1,50 |  | 1,00 | D
+  |  | 70 y 60 | 3,50 | 1,00 / 1,50 |  | 0,75 | E
+  |  | 50 y 40 | 3,00 a 3,50 | 0,50 / 1,00 |  | 0,50 | E
+  | Vía colectora - distribuidora y ramal de enlace de sentido único | 100 | 3,50 | 1,50 | 2,50 | 1,00 | D
+  |  | 90 y 80 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | D
+  |  | 70 y 60 | 3,50 | 1,00 / 1,50 | 2,50 | 1,00 | E
+  |  | 50 y 40 | 3,50 | 0,50 / 1,00 | 1,50 / 2,50 | 1,00 | E
+  | Ramal de enlace de doble sentido | 100 | 3,50 | 2,50 |  | 1,00 | D
+  |  | 90 y 80 | 3,50 | 2,50 |  | 1,00 | D
+  |  | 70 y 60 | 3,50 | 2,50 |  | 1,00 | E
+  |  | 50 y 40 | 3,50 | 1,50 / 2,50 |  | 1,00 | E
+  | Vía de servicio de sentido único | 90 y 80 | 3,50 | 1,00 | 1,50 | 1,00 | D
+  |  | 70 y 60 | 3,50 | 1,00 | 1,00 / 1,50 | 0,75 | E
+  |  | 50 y 40 | 3,00 a 3,50 | 0,50 / 1,00 | 1,00 | 0,50 | E
+  | Vía de servicio de doble sentido | 90 y 80 | 3,50 | 1,50 |  | 1,00 | D
+  |  | 70 y 60 | 3,50 | 1,00 / 1,50 |  | 0,75 | E
+  |  | 50 y 40 | 3,00 a 3,50 | 0,50 / 1,00 |  | 0,50 | E
+  | Si los ramales de enlace, los ramales de transferencia, las vías colectoras - distribuidoras, las vías de servicio y las vías laterales solo tuviesen un carril su ancho será de cuatro metros (4,00 m) y, en curvas, tres metros y cincuenta centímetros (3,50 m) más el sobreancho correspondiente (epígrafe 7.3.5) con un valor mínimo de cuatro metros (≥ 4,00 m). |  |  |  |  |  | 
+
+### TABLA 8.1 — LONGITUD (m) DE LAS CUÑAS DE TRANSICIÓN (pag 105)
+  | VELOCIDAD DE PROYECTO (V) p (km/h) | LONGITUD DE LAS CUÑAS DE TRANSICIÓN (m)
+  | 140 y 130 | V (km/h) + 10 p
+  | 120 | 135
+  | 110 | 130
+  | 100 | 125
+  | 90 | 115
+  | 80 | 100
+  | 70 | 80
+  | 60 | 60
+  | 50 | 40
+  | 40 | 25
+
+### TABLA 8.3 — LONGITUD (m) DE CUÑAS DE CAMBIO DE VELOCIDAD (pag 109)
+  | VELOCIDAD DE PROYECTO (V) P (km/h) | LONGITUD DE LAS CUÑAS DE ACELERACIÓN Y DECELERACIÓN (m)
+  | 100 | 125
+  | 90 | 115
+  | 80 | 100
+  | 70 | 80
+  | 60 | 60
+  | 50 | 40
+  | 40 | 25
+
+### TABLA 8.4 — LONGITUD DEL LECHO DE FRENADO (pag 138)
+  | VELOCIDAD DE ENTRADA AL LECHO DE FRENADO (km/h) | LONGITUD (L) DEL LECHO DE FRENADO (m)
+  | 120 | 165
+  | 100 | 115
+  | 85 | 85
+  | 70 | 60
+  | 60 | 45
+  | 50 | 35
+
+### TABLA 9.3 — DISTANCIAS MÍNIMAS ENTRE CONEXIONES CON CARRETERAS CONVENCIONALES EN (pag 167)
+  | CLASE DE CARRETERA CONVENCIONAL | IMD EN EL AÑO HORIZONTE | DISTANCIA MÍNIMA (m) |  | 
+  |  |  | A | B | C
+  | C-100 | ≥ 5 000 | 1 200 | 250 | 1 000
+  |  | < 5 000 | 500 | 125 | 500
+  | C-90 y C-80 | ≥ 5 000 | 1 200 | 250 | 1 000
+  |  | 5 000 > IMD ≥ 1 500 | 500 | 125 | 500
+  |  | < 1 500 | 250 | 100 | 250
+  | C-70 y C-60 | Cualquiera | 250 | 100 | 250
+  | C-50 y C-40 | Cualquiera | 125 | 75 | 125
+
+### TABLA 9.4 — VELOCIDAD DE PROYECTO (VP) (pag 176)
+  | VELOCIDAD DE PROYECTO (V) P (km/h) | LONGITUD / DISTANCIA MÍNIMA (m)
+  | 140, 130, 120, 110, 100, 90 y 80 | 250
+  | 70 y 60 | 125
+  | 50 y 40 | 75
+
+### TABLA 10.3 — PERALTE EN VÍAS DE GIRO CANALIZADAS (pag 187)
+  | RADIO (m) | PERALTE (%)
+  | R ≤ 30 | 2
+  | 30 < R < 50 | R−22 4
+  | R ≥ 50 | 7
+
+### TABLA 10.4 — ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE UN CARRIL (pag 195)
+  | DIÁMETRO EXTERIOR (m) DE LA CALZADA ANULAR | ANCHO (m)
+  | 28 | 8,0
+  | 32 | 7,2
+  | 36 | 6,7
+  | 40 | 6,3
+  | 44 | 6,0
+  | 48 | 5,8
+  | 52 | 5,6
+  | 56 | 5,4
+  | 60 | 5,3
+
+### TABLA 10.5 — ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE DOS CARRILES (pag 196)
+  | DIÁMETRO EXTERIOR (m) DE LA CALZADA ANULAR | ANCHO (m) |  | 
+  |  | HIPÓTESIS DE PASO (TABLA 10.2) |  | 
+  |  | SITUACIÓN II | SITUACIÓN III | SITUACIÓN IV
+  | 28 | 8,0 | 9,6 | 12,6
+  | 32 | 7,7 | 9,1 | 11,1
+  | 36 | 7,5 | 8,7 | 10,4
+  | 40 | 7,4 | 8,5 | 9,9
+  | 44 | 7,3 | 8,3 | 9,5
+  | 48 | 7,2 | 8,1 | 9,2
+  | 52 | 7,1 | 8,0 | 9,0
+  | 56 | 7,0 | 7,9 | 8,8
+  | 60 | 7,0 | 7,8 | 8,6
+
+### TABLA 10.8 — TIPO DE RAMAL DE ENLACE (pag 199)
+  | TIPO DE RAMAL DE ENLACE | VELOCIDAD DE PROYECTO (V) MÍNIMA (km/h) P | 
+  |  | TRAMOS INTERURBANOS Y PERIURBANOS | TRAMOS URBANOS
+  | Lazo | 50 | 40
+  | Directo a derechas | 60 | 50
+  | Asa interior | 60 | 50
+  | Semidirecto | 60 | 50
+  | Círculo | 80 | 70
+  | Asa exterior | 80 | 70
+  | Directo a izquierdas | 80 | 70

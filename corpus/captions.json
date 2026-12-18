@@ -1,0 +1,167 @@
+[
+ {
+  "pagina": 16,
+  "id": "2.1",
+  "titulo": "DEFINICIONES DE AUTOPISTA, AUTOVÍA, CARRETERA MULTICARRIL"
+ },
+ {
+  "pagina": 17,
+  "id": "2.2",
+  "titulo": "TIPO DE RELIEVE"
+ },
+ {
+  "pagina": 27,
+  "id": "3.1",
+  "titulo": "COEFICIENTE DE ROZAMIENTO LONGITUDINAL MOVILIZADO (fl)"
+ },
+ {
+  "pagina": 30,
+  "id": "3.2",
+  "titulo": "Vp (km/h)"
+ },
+ {
+  "pagina": 30,
+  "id": "3.3",
+  "titulo": "Vp (km/h)"
+ },
+ {
+  "pagina": 34,
+  "id": "3.5",
+  "titulo": "TIPO DE INTERSECCIÓN"
+ },
+ {
+  "pagina": 39,
+  "id": "4.1",
+  "titulo": "LONGITUDES MÍNIMA Y MÁXIMA RECOMENDABLES EN ALINEACIONES RECTAS"
+ },
+ {
+  "pagina": 40,
+  "id": "4.2",
+  "titulo": "VELOCIDAD DE PROYECTO (Vp)"
+ },
+ {
+  "pagina": 41,
+  "id": "4.3",
+  "titulo": "COEFICIENTE DE ROZAMIENTO TRANSVERSAL MÁXIMO MOVILIZADO (ft MAX)"
+ },
+ {
+  "pagina": 42,
+  "id": "4.4",
+  "titulo": "RELACIÓN VELOCIDAD DE PROYECTO - RADIO MÍNIMO - PERALTE MÁXIMO"
+ },
+ {
+  "pagina": 43,
+  "id": "4.5",
+  "titulo": "GRUPO"
+ },
+ {
+  "pagina": 46,
+  "id": "4.6",
+  "titulo": "Ve e (km/h)"
+ },
+ {
+  "pagina": 53,
+  "id": "4.7",
+  "titulo": "RELACIÓN ENTRE RADIOS DE CURVAS CIRCULARES CONSECUTIVAS SIN RECTA"
+ },
+ {
+  "pagina": 64,
+  "id": "5.1",
+  "titulo": "VELOCIDAD DE PROYECTO (Vp)"
+ },
+ {
+  "pagina": 64,
+  "id": "5.2",
+  "titulo": "VELOCIDAD DE"
+ },
+ {
+  "pagina": 68,
+  "id": "5.3",
+  "titulo": "PARÁMETROS MÍNIMOS DE LOS ACUERDOS VERTICALES PARA DISPONER DE"
+ },
+ {
+  "pagina": 84,
+  "id": "7.1",
+  "titulo": "DIMENSIONES DE LA SECCIÓN TRANSVERSAL"
+ },
+ {
+  "pagina": 91,
+  "id": "7.2",
+  "titulo": "CLASE DE CARRETERA"
+ },
+ {
+  "pagina": 94,
+  "id": "7.3",
+  "titulo": "CLASE DE CARRETERA"
+ },
+ {
+  "pagina": 105,
+  "id": "8.1",
+  "titulo": "LONGITUD (m) DE LAS CUÑAS DE TRANSICIÓN"
+ },
+ {
+  "pagina": 107,
+  "id": "8.2",
+  "titulo": "LONGITUDES (L) DE LOS CARRILES DE CAMBIO DE VELOCIDAD (m)"
+ },
+ {
+  "pagina": 109,
+  "id": "8.3",
+  "titulo": "LONGITUD (m) DE CUÑAS DE CAMBIO DE VELOCIDAD"
+ },
+ {
+  "pagina": 138,
+  "id": "8.4",
+  "titulo": "LONGITUD DEL LECHO DE FRENADO"
+ },
+ {
+  "pagina": 146,
+  "id": "9.1",
+  "titulo": "ELEMENTOS BÁSICOS PARA MATERIALIZAR MOVIMIENTOS DE ENTRADA Y SALIDA"
+ },
+ {
+  "pagina": 148,
+  "id": "9.2",
+  "titulo": "MANIOBRAS DE GIRO A LA IZQUIERDA EN CARRETERAS CONVENCIONALES"
+ },
+ {
+  "pagina": 167,
+  "id": "9.3",
+  "titulo": "DISTANCIAS MÍNIMAS ENTRE CONEXIONES CON CARRETERAS CONVENCIONALES EN"
+ },
+ {
+  "pagina": 176,
+  "id": "9.4",
+  "titulo": "VELOCIDAD DE PROYECTO (VP)"
+ },
+ {
+  "pagina": 180,
+  "id": "10.1",
+  "titulo": "VEHÍCULOS PATRÓN CARACTERÍSTICOS EN NUDOS (EXCEPTO EN GLORIETAS)"
+ },
+ {
+  "pagina": 180,
+  "id": "10.2",
+  "titulo": "VEHÍCULOS PATRÓN CARACTERÍSTICOS EN GLORIETAS"
+ },
+ {
+  "pagina": 187,
+  "id": "10.3",
+  "titulo": "PERALTE EN VÍAS DE GIRO CANALIZADAS"
+ },
+ {
+  "pagina": 195,
+  "id": "10.4",
+  "titulo": "ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE UN CARRIL"
+ },
+ {
+  "pagina": 196,
+  "id": "10.5",
+  "titulo": "ANCHO CONJUNTO (m) DE UNA CALZADA ANULAR DE DOS CARRILES"
+ },
+ {
+  "pagina": 199,
+  "id": "10.8",
+  "titulo": "TIPO DE RAMAL DE ENLACE"
+ }
+]

@@ -1,0 +1,116 @@
+{
+ "paginas": 235,
+ "chars_totales": 390495,
+ "capitulos": 9,
+ "capitulos_detalle": {
+  "2": {
+   "titulo": "Carreteras: Generalidades",
+   "pagina": 23
+  },
+  "3": {
+   "titulo": "Datos Básicos para el Estudio del Trazado",
+   "pagina": 35
+  },
+  "4": {
+   "titulo": "Trazado en Planta",
+   "pagina": 61
+  },
+  "5": {
+   "titulo": "Trazado en Alzado",
+   "pagina": 71
+  },
+  "6": {
+   "titulo": "Coordinación del trazado en planta y alzado",
+   "pagina": 79
+  },
+  "7": {
+   "titulo": "Sección transversal",
+   "pagina": 99
+  },
+  "8": {
+   "titulo": "Carriles Adicionales y otros Elementos de Trazado",
+   "pagina": 141
+  },
+  "9": {
+   "titulo": "Conexiones y Accesos a las Carreteras",
+   "pagina": 177
+  },
+  "10": {
+   "titulo": "Nudos",
+   "pagina": 203
+  }
+ },
+ "secciones_cuerpo": 146,
+ "secciones_indice": 141,
+ "indice_en_cuerpo": 130,
+ "solo_indice": [
+  "1",
+  "10",
+  "197",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "solo_cuerpo": [
+  "1.000",
+  "10.7.5",
+  "10.7.6",
+  "2.000",
+  "2.4",
+  "3.000",
+  "4.000",
+  "4.6",
+  "8.9",
+  "8.9.1",
+  "8.9.2",
+  "9.2.1",
+  "9.5",
+  "9.6",
+  "9.6.1",
+  "9.6.2"
+ ],
+ "tablas_find_tables": 46,
+ "captions_tabla_cuadro": 145,
+ "captions_ids": [
+  "10.1",
+  "10.2",
+  "10.3",
+  "10.4",
+  "10.5",
+  "10.8",
+  "2.1",
+  "2.2",
+  "3.1",
+  "3.2",
+  "3.3",
+  "3.4",
+  "3.437",
+  "3.5",
+  "4.1",
+  "4.2",
+  "4.3",
+  "4.4",
+  "4.5",
+  "4.6",
+  "4.7",
+  "5.1",
+  "5.2",
+  "5.3",
+  "7.1",
+  "7.2",
+  "7.3",
+  "8.1",
+  "8.2",
+  "8.3",
+  "8.4",
+  "9.1",
+  "9.2",
+  "9.3",
+  "9.4"
+ ]
+}

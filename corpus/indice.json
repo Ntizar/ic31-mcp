@@ -1,0 +1,566 @@
+{
+ "1": {
+  "titulo": "INTRODUCCIÓN Y OBJETO DE LA NORMA",
+  "pagina": 7
+ },
+ "1.1": {
+  "titulo": "INTRODUCCIÓN",
+  "pagina": 7
+ },
+ "1.2": {
+  "titulo": "OBJETO Y ÁMBITO DE APLICACIÓN",
+  "pagina": 7
+ },
+ "2": {
+  "titulo": "CARRETERAS: GENERALIDADES",
+  "pagina": 9
+ },
+ "2.1": {
+  "titulo": "DENOMINACIÓN DE LAS CARRETERAS",
+  "pagina": 9
+ },
+ "2.2": {
+  "titulo": "CLASES Y TRAMOS DE CARRETERAS",
+  "pagina": 11
+ },
+ "2.3": {
+  "titulo": "TIPOS DE PROYECTOS",
+  "pagina": 13
+ },
+ "2.5": {
+  "titulo": "FUNCIONALIDAD DEL SISTEMA VIARIO",
+  "pagina": 14
+ },
+ "2.6": {
+  "titulo": "CONCEPTO DE TRAMO URBANO Y PERIURBANO DE UNA CARRETERA",
+  "pagina": 15
+ },
+ "2.7": {
+  "titulo": "VÍAS CON CONSIDERACIÓN DE CARRETERA",
+  "pagina": 16
+ },
+ "2.8": {
+  "titulo": "ELEMENTO FUNCIONAL DE UNA CARRETERA",
+  "pagina": 17
+ },
+ "3": {
+  "titulo": "DATOS BÁSICOS PARA EL ESTUDIO DEL TRAZADO",
+  "pagina": 19
+ },
+ "3.1": {
+  "titulo": "VELOCIDAD",
+  "pagina": 19
+ },
+ "3.2": {
+  "titulo": "VISIBILIDAD",
+  "pagina": 20
+ },
+ "3.2.1": {
+  "titulo": "DISTANCIA DE PARADA",
+  "pagina": 20
+ },
+ "3.2.2": {
+  "titulo": "VISIBILIDAD DE PARADA",
+  "pagina": 23
+ },
+ "3.2.3": {
+  "titulo": "DISTANCIA DE ADELANTAMIENTO",
+  "pagina": 24
+ },
+ "3.2.4": {
+  "titulo": "VISIBILIDAD DE ADELANTAMIENTO",
+  "pagina": 24
+ },
+ "3.2.5": {
+  "titulo": "DISTANCIA DE DECISIÓN",
+  "pagina": 25
+ },
+ "3.2.6": {
+  "titulo": "VISIBILIDAD DE DECISIÓN",
+  "pagina": 25
+ },
+ "3.2.7": {
+  "titulo": "DISTANCIA DE CRUCE",
+  "pagina": 26
+ },
+ "3.2.8": {
+  "titulo": "VISIBILIDAD DE CRUCE",
+  "pagina": 28
+ },
+ "3.2.9": {
+  "titulo": "ANÁLISIS DE LAS VISIBILIDADES MEDIANTE SIMULACIÓN",
+  "pagina": 30
+ },
+ "4": {
+  "titulo": "TRAZADO EN PLANTA",
+  "pagina": 31
+ },
+ "4.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 31
+ },
+ "4.2": {
+  "titulo": "RECTAS",
+  "pagina": 32
+ },
+ "4.2.1": {
+  "titulo": "LONGITUDES MÍNIMA Y MÁXIMA",
+  "pagina": 32
+ },
+ "4.2.2": {
+  "titulo": "RECTA DE LONGITUD LIMITADA",
+  "pagina": 33
+ },
+ "4.3": {
+  "titulo": "CURVAS CIRCULARES",
+  "pagina": 34
+ },
+ "4.3.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 34
+ },
+ "4.3.2": {
+  "titulo": "CARACTERÍSTICAS",
+  "pagina": 35
+ },
+ "4.3.3": {
+  "titulo": "RADIOS Y PERALTES",
+  "pagina": 36
+ },
+ "4.4": {
+  "titulo": "CURVAS DE ACUERDO",
+  "pagina": 37
+ },
+ "4.4.1": {
+  "titulo": "FUNCIONES Y UTILIZACIÓN",
+  "pagina": 37
+ },
+ "4.4.2": {
+  "titulo": "FORMA Y CARACTERÍSTICAS",
+  "pagina": 38
+ },
+ "4.4.3": {
+  "titulo": "PARÁMETRO Y LONGITUD MÍNIMOS",
+  "pagina": 39
+ },
+ "4.4.4": {
+  "titulo": "LONGITUDES MÁXIMAS",
+  "pagina": 46
+ },
+ "4.4.5": {
+  "titulo": "DESARROLLO MÍNIMO",
+  "pagina": 46
+ },
+ "4.4.6": {
+  "titulo": "SIMETRÍA",
+  "pagina": 46
+ },
+ "4.4.7": {
+  "titulo": "CLOTOIDES DE VÉRTICE Y OTRAS ALINEACIONES",
+  "pagina": 46
+ },
+ "4.4.8": {
+  "titulo": "ÁNGULOS DE GIRO PEQUEÑOS",
+  "pagina": 46
+ },
+ "4.5": {
+  "titulo": "COORDINACIÓN ENTRE ALINEACIONES CURVAS CONSECUTIVAS",
+  "pagina": 47
+ },
+ "4.7": {
+  "titulo": "BOMBEO Y PERALTE",
+  "pagina": 51
+ },
+ "4.7.1": {
+  "titulo": "EJE DE GIRO DE LA SECCIÓN TRANSVERSAL",
+  "pagina": 51
+ },
+ "4.7.2": {
+  "titulo": "DESVANECIMIENTO DEL BOMBEO Y TRANSICIÓN DEL PERALTE",
+  "pagina": 52
+ },
+ "5": {
+  "titulo": "TRAZADO EN ALZADO",
+  "pagina": 57
+ },
+ "5.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 57
+ },
+ "5.2": {
+  "titulo": "INCLINACIÓN DE LAS RASANTES",
+  "pagina": 58
+ },
+ "5.2.1": {
+  "titulo": "VALORES MÁXIMOS Y MÍNIMOS",
+  "pagina": 58
+ },
+ "5.2.2": {
+  "titulo": "CARRILES ADICIONALES",
+  "pagina": 59
+ },
+ "5.2.3": {
+  "titulo": "TÚNELES",
+  "pagina": 59
+ },
+ "5.3": {
+  "titulo": "ACUERDOS VERTICALES",
+  "pagina": 59
+ },
+ "5.3.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 59
+ },
+ "5.3.2": {
+  "titulo": "PARÁMETROS MÍNIMOS DE LAS CURVAS DE ACUERDO VERTICAL",
+  "pagina": 60
+ },
+ "5.3.3": {
+  "titulo": "LONGITUDES DE LAS CURVAS DE ACUERDO VERTICAL",
+  "pagina": 64
+ },
+ "6": {
+  "titulo": "COORDINACIÓN DEL TRAZADO EN PLANTA Y ALZADO",
+  "pagina": 67
+ },
+ "7": {
+  "titulo": "SECCIÓN TRANSVERSAL",
+  "pagina": 75
+ },
+ "7.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 75
+ },
+ "7.2": {
+  "titulo": "CARRILES BÁSICOS DE LA SECCIÓN TRANSVERSAL TIPO",
+  "pagina": 75
+ },
+ "7.3": {
+  "titulo": "SECCIÓN TRANSVERSAL EN PLANTA",
+  "pagina": 77
+ },
+ "7.3.1": {
+  "titulo": "ELEMENTOS Y SUS DIMENSIONES",
+  "pagina": 77
+ },
+ "7.3.2": {
+  "titulo": "MEDIANA Y TERCIANA",
+  "pagina": 79
+ },
+ "7.3.3": {
+  "titulo": "BOMBEO EN RECTA",
+  "pagina": 79
+ },
+ "7.3.4": {
+  "titulo": "PENDIENTES TRANSVERSALES EN CURVA",
+  "pagina": 80
+ },
+ "7.3.5": {
+  "titulo": "SOBREANCHO EN CURVAS",
+  "pagina": 80
+ },
+ "7.3.6": {
+  "titulo": "DESMONTES, RELLENOS, CUNETAS Y OTROS ELEMENTOS",
+  "pagina": 81
+ },
+ "7.3.7": {
+  "titulo": "ALTURA LIBRE",
+  "pagina": 81
+ },
+ "7.4": {
+  "titulo": "SECCIONES TRANSVERSALES SINGULARES",
+  "pagina": 82
+ },
+ "7.4.1": {
+  "titulo": "TÚNELES, SOTERRAMIENTOS Y CUBRIMIENTOS",
+  "pagina": 82
+ },
+ "7.4.2": {
+  "titulo": "OBRAS DE PASO",
+  "pagina": 86
+ },
+ "7.4.3": {
+  "titulo": "CARRILES ADICIONALES Y APARTADEROS",
+  "pagina": 89
+ },
+ "7.5": {
+  "titulo": "TRANSICIÓN DEL ANCHO DE CARRILES Y ARCENES",
+  "pagina": 89
+ },
+ "7.6": {
+  "titulo": "ANÁLISIS DE OBSTÁCULOS EN CALZADAS Y MÁRGENES",
+  "pagina": 91
+ },
+ "8": {
+  "titulo": "CARRILES ADICIONALES Y OTROS ELEMENTOS DE TRAZADO",
+  "pagina": 95
+ },
+ "8.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 95
+ },
+ "8.2": {
+  "titulo": "ELEMENTOS DE CAMBIO DE TRAYECTORIA Y VELOCIDAD",
+  "pagina": 96
+ },
+ "8.2.1": {
+  "titulo": "CARRILES DE CAMBIO DE VELOCIDAD",
+  "pagina": 96
+ },
+ "8.2.2": {
+  "titulo": "CUÑAS DE CAMBIO DE VELOCIDAD",
+  "pagina": 102
+ },
+ "8.2.3": {
+  "titulo": "ENVOLVENTES DE GIRO Y APROXIMACIONES",
+  "pagina": 104
+ },
+ "8.3": {
+  "titulo": "CARRILES CENTRALES DE ALMACENAMIENTO Y ESPERA",
+  "pagina": 107
+ },
+ "8.4": {
+  "titulo": "CARRILES DE CONFLUENCIA O BIFURCACIÓN",
+  "pagina": 109
+ },
+ "8.5": {
+  "titulo": "CARRILES EN RAMPA Y PENDIENTE",
+  "pagina": 112
+ },
+ "8.5.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 112
+ },
+ "8.5.2": {
+  "titulo": "DISPOSICIÓN",
+  "pagina": 112
+ },
+ "8.5.3": {
+  "titulo": "DIMENSIONES",
+  "pagina": 113
+ },
+ "8.6": {
+  "titulo": "CARRILES DE TRENZADO",
+  "pagina": 117
+ },
+ "8.7": {
+  "titulo": "CARRILES DE ADELANTAMIENTO",
+  "pagina": 118
+ },
+ "8.8": {
+  "titulo": "CARRILES DE CONVERGENCIA Y DE DIVERGENCIA",
+  "pagina": 120
+ },
+ "8.9.3": {
+  "titulo": "PLATAFORMAS PARA VEHÍCULOS PESADOS (VP)",
+  "pagina": 125
+ },
+ "8.10": {
+  "titulo": "PARADAS DE VEHÍCULOS DE TRANSPORTE COLECTIVO",
+  "pagina": 126
+ },
+ "8.11": {
+  "titulo": "APARTADEROS",
+  "pagina": 128
+ },
+ "8.11.1": {
+  "titulo": "APARTADEROS DE CONSERVACIÓN Y EXPLOTACIÓN",
+  "pagina": 128
+ },
+ "8.11.2": {
+  "titulo": "APARTADEROS DE EMERGENCIA",
+  "pagina": 129
+ },
+ "8.11.3": {
+  "titulo": "APARTADEROS PARA REVISIÓN Y CONTROL DE VEHÍCULOS PESADOS",
+  "pagina": 130
+ },
+ "8.12": {
+  "titulo": "LECHOS DE FRENADO",
+  "pagina": 131
+ },
+ "8.13": {
+  "titulo": "PASOS DE MEDIANA Y TERCIANA",
+  "pagina": 133
+ },
+ "8.14": {
+  "titulo": "RAMALES DE TRANSFERENCIA",
+  "pagina": 134
+ },
+ "8.15": {
+  "titulo": "VÍAS CICLISTAS ADYACENTES A CARRETERAS",
+  "pagina": 136
+ },
+ "9": {
+  "titulo": "CONEXIONES Y ACCESOS A LAS CARRETERAS",
+  "pagina": 137
+ },
+ "9.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 137
+ },
+ "9.1.1": {
+  "titulo": "MANIOBRAS DE GIRO A LA DERECHA",
+  "pagina": 139
+ },
+ "9.1.2": {
+  "titulo": "MANIOBRAS DE GIRO A LA IZQUIERDA",
+  "pagina": 141
+ },
+ "9.2": {
+  "titulo": "CONEXIONES EN AUTOPISTAS, AUTOVÍAS Y CARRETERAS MULTICARRIL",
+  "pagina": 143
+ },
+ "9.2.2": {
+  "titulo": "VÍAS DE SERVICIO, ÁREAS DE SERVICIO Y ÁREAS DE DESCANSO",
+  "pagina": 151
+ },
+ "9.2.3": {
+  "titulo": "TRAMOS URBANOS Y PERIURBANOS",
+  "pagina": 156
+ },
+ "9.3": {
+  "titulo": "CONEXIONES EN CARRETERAS CONVENCIONALES",
+  "pagina": 160
+ },
+ "9.3.1": {
+  "titulo": "CONDICIONES DE UTILIZACIÓN",
+  "pagina": 160
+ },
+ "9.3.2": {
+  "titulo": "DISTANCIAS",
+  "pagina": 160
+ },
+ "9.4": {
+  "titulo": "CONEXIONES DE VÍAS DE SERVICIO",
+  "pagina": 164
+ },
+ "9.5.1": {
+  "titulo": "ACCESOS EN CARRETERAS CONVENCIONALES",
+  "pagina": 167
+ },
+ "9.5.2": {
+  "titulo": "ACCESOS EN VÍAS DE SERVICIO",
+  "pagina": 169
+ },
+ "9.6.3": {
+  "titulo": "TÚNELES, SOTERRAMIENTOS Y CUBRIMIENTOS",
+  "pagina": 171
+ },
+ "9.6.4": {
+  "titulo": "OBRAS DE PASO DE SECCIÓN TRANSVERSAL REDUCIDA",
+  "pagina": 172
+ },
+ "10": {
+  "titulo": "NUDOS",
+  "pagina": 173
+ },
+ "10.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 173
+ },
+ "10.2": {
+  "titulo": "CONCEPCIÓN Y ELECCIÓN DE UN NUDO",
+  "pagina": 175
+ },
+ "10.3": {
+  "titulo": "DELIMITACIÓN FÍSICA, ZONAS DE INFLUENCIA Y CENTROS DE UN NUDO",
+  "pagina": 176
+ },
+ "10.4": {
+  "titulo": "TRAZADO DEL NUDO",
+  "pagina": 179
+ },
+ "10.4.1": {
+  "titulo": "TRAYECTORIAS",
+  "pagina": 179
+ },
+ "10.4.2": {
+  "titulo": "EMPLAZAMIENTO",
+  "pagina": 180
+ },
+ "10.4.3": {
+  "titulo": "TRAZADO EN PLANTA",
+  "pagina": 180
+ },
+ "10.4.4": {
+  "titulo": "TRAZADO EN ALZADO",
+  "pagina": 181
+ },
+ "10.4.5": {
+  "titulo": "COORDINACIÓN PLANTA-ALZADO",
+  "pagina": 181
+ },
+ "10.4.6": {
+  "titulo": "SECCIÓN TRANSVERSAL",
+  "pagina": 182
+ },
+ "10.5": {
+  "titulo": "INTERSECCIONES",
+  "pagina": 183
+ },
+ "10.5.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 183
+ },
+ "10.5.2": {
+  "titulo": "PLANTA",
+  "pagina": 183
+ },
+ "10.5.3": {
+  "titulo": "ALZADO",
+  "pagina": 184
+ },
+ "10.5.4": {
+  "titulo": "INTERSECCIONES DE VÍAS CICLISTAS CON CARRETERAS",
+  "pagina": 184
+ },
+ "10.6": {
+  "titulo": "INTERSECCIONES TIPO GLORIETA",
+  "pagina": 184
+ },
+ "10.6.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 184
+ },
+ "10.6.2": {
+  "titulo": "PLANTA",
+  "pagina": 185
+ },
+ "10.6.3": {
+  "titulo": "ALZADO",
+  "pagina": 188
+ },
+ "10.6.4": {
+  "titulo": "SECCIÓN TRANSVERSAL",
+  "pagina": 188
+ },
+ "10.6.5": {
+  "titulo": "CONEXIÓN CON LA CALZADA ANULAR DE UNA GLORIETA",
+  "pagina": 191
+ },
+ "10.7": {
+  "titulo": "ENLACES",
+  "pagina": 191
+ },
+ "10.7.1": {
+  "titulo": "GENERALIDADES",
+  "pagina": 191
+ },
+ "10.7.2": {
+  "titulo": "RAMALES DE ENLACE",
+  "pagina": 192
+ },
+ "10.7.3": {
+  "titulo": "VELOCIDAD DE PROYECTO DE LOS RAMALES DE ENLACE",
+  "pagina": 192
+ },
+ "10.7.4": {
+  "titulo": "VARIACIÓN DE LA VELOCIDAD EN LOS RAMALES DE ENLACE",
+  "pagina": 193
+ },
+ "197": {
+  "titulo": "GLOSARIO DE TÉRMINOS",
+  "pagina": 199
+ }
+}

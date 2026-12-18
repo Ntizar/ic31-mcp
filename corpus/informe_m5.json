@@ -1,0 +1,3507 @@
+{
+ "resumen": {
+  "M0": {
+   "hit": 0,
+   "gate": 0,
+   "abst": 0,
+   "fp": 6
+  },
+  "M1": {
+   "hit": 32,
+   "gate": 0,
+   "abst": 0,
+   "fp": 6
+  },
+  "M2": {
+   "hit": 32,
+   "gate": 25,
+   "abst": 6,
+   "fp": 0
+  },
+  "M3": {
+   "hit": 48,
+   "gate": 49,
+   "abst": 6,
+   "fp": 0
+  }
+ },
+ "resultados": {
+  "M0": [
+   {
+    "id": "T01",
+    "tipo": "tabla",
+    "top5": [
+     "c75",
+     "c35",
+     "c36",
+     "c74",
+     "c34"
+    ],
+    "top1_score": -23.81768000924698,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T02",
+    "tipo": "tabla",
+    "top5": [
+     "c35",
+     "c75",
+     "c36",
+     "c34",
+     "c74"
+    ],
+    "top1_score": -21.579370645572496,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T03",
+    "tipo": "tabla",
+    "top5": [
+     "c49",
+     "c44",
+     "c443",
+     "c436",
+     "c45"
+    ],
+    "top1_score": -6.041310559858067,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T04",
+    "tipo": "tabla",
+    "top5": [
+     "c56",
+     "c57",
+     "c54",
+     "c443",
+     "c49"
+    ],
+    "top1_score": -14.251326983559153,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T05",
+    "tipo": "tabla",
+    "top5": [
+     "c72",
+     "c71",
+     "c69",
+     "c73",
+     "c76"
+    ],
+    "top1_score": -16.23348134206381,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T06",
+    "tipo": "tabla",
+    "top5": [
+     "c228",
+     "c86",
+     "c436",
+     "c69",
+     "c322"
+    ],
+    "top1_score": -8.161768150224301,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T07",
+    "tipo": "tabla",
+    "top5": [
+     "c447",
+     "c446",
+     "c69",
+     "c322",
+     "c585"
+    ],
+    "top1_score": -8.367177440034059,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T08",
+    "tipo": "tabla",
+    "top5": [
+     "c72",
+     "c71",
+     "c73",
+     "c69",
+     "c119"
+    ],
+    "top1_score": -25.667691497931994,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T09",
+    "tipo": "tabla",
+    "top5": [
+     "c75",
+     "c76",
+     "c74",
+     "c73",
+     "c35"
+    ],
+    "top1_score": -37.930505954721404,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T10",
+    "tipo": "tabla",
+    "top5": [
+     "c77",
+     "c1",
+     "c78",
+     "c227",
+     "c76"
+    ],
+    "top1_score": -28.793961789599983,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T11",
+    "tipo": "tabla",
+    "top5": [
+     "c77",
+     "c1",
+     "c227",
+     "c2",
+     "c133"
+    ],
+    "top1_score": -30.682139668216813,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T12",
+    "tipo": "tabla",
+    "top5": [
+     "c98",
+     "c77",
+     "c78",
+     "c106",
+     "c80"
+    ],
+    "top1_score": -13.189672482101821,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T13",
+    "tipo": "tabla",
+    "top5": [
+     "c77",
+     "c75",
+     "c73",
+     "c76",
+     "c113"
+    ],
+    "top1_score": -18.938289915890458,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T14",
+    "tipo": "tabla",
+    "top5": [
+     "c77",
+     "c113",
+     "c75",
+     "c73",
+     "c102"
+    ],
+    "top1_score": -16.415734443714133,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T15",
+    "tipo": "tabla",
+    "top5": [
+     "c78",
+     "c77",
+     "c79",
+     "c105",
+     "c113"
+    ],
+    "top1_score": -24.610808631528748,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T16",
+    "tipo": "tabla",
+    "top5": [
+     "c77",
+     "c78",
+     "c103",
+     "c97",
+     "c79"
+    ],
+    "top1_score": -18.13723699227618,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T17",
+    "tipo": "tabla",
+    "top5": [
+     "c1",
+     "c49",
+     "c227",
+     "c226",
+     "c72"
+    ],
+    "top1_score": -9.383357434024301,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T18",
+    "tipo": "tabla",
+    "top5": [
+     "c123",
+     "c77",
+     "c1",
+     "c227",
+     "c72"
+    ],
+    "top1_score": -26.94105901440856,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T19",
+    "tipo": "tabla",
+    "top5": [
+     "c124",
+     "c125",
+     "c123",
+     "c7",
+     "c418"
+    ],
+    "top1_score": -7.835855390328536,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T20",
+    "tipo": "tabla",
+    "top5": [
+     "c131",
+     "c133",
+     "c136",
+     "c130",
+     "c135"
+    ],
+    "top1_score": -14.663529968315334,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T21",
+    "tipo": "tabla",
+    "top5": [
+     "c133",
+     "c135",
+     "c131",
+     "c204",
+     "c136"
+    ],
+    "top1_score": -16.04329228188173,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T22",
+    "tipo": "tabla",
+    "top5": [
+     "c1",
+     "c227",
+     "c123",
+     "c79",
+     "c49"
+    ],
+    "top1_score": -21.055233518305922,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T23",
+    "tipo": "tabla",
+    "top5": [
+     "c1",
+     "c158",
+     "c79",
+     "c156",
+     "c452"
+    ],
+    "top1_score": -16.003571238024694,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T24",
+    "tipo": "tabla",
+    "top5": [
+     "c147",
+     "c342",
+     "c158",
+     "c1",
+     "c536"
+    ],
+    "top1_score": -21.880661981261603,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T25",
+    "tipo": "tabla",
+    "top5": [
+     "c219",
+     "c270",
+     "c221",
+     "c436",
+     "c259"
+    ],
+    "top1_score": -15.27050446731989,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T26",
+    "tipo": "tabla",
+    "top5": [
+     "c232",
+     "c220",
+     "c409",
+     "c230",
+     "c222"
+    ],
+    "top1_score": -10.925264675671528,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T27",
+    "tipo": "tabla",
+    "top5": [
+     "c321",
+     "c319",
+     "c318",
+     "c320",
+     "c317"
+    ],
+    "top1_score": -18.114795979136197,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T28",
+    "tipo": "tabla",
+    "top5": [
+     "c407",
+     "c408",
+     "c433",
+     "c422",
+     "c342"
+    ],
+    "top1_score": -24.678231384621814,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T29",
+    "tipo": "tabla",
+    "top5": [
+     "c414",
+     "c407",
+     "c371",
+     "c413",
+     "c412"
+    ],
+    "top1_score": -9.138583788335945,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T30",
+    "tipo": "tabla",
+    "top5": [
+     "c436",
+     "c44",
+     "c69",
+     "c443",
+     "c432"
+    ],
+    "top1_score": -10.940020434581596,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T31",
+    "tipo": "tabla",
+    "top5": [
+     "c471",
+     "c470",
+     "c105",
+     "c85",
+     "c116"
+    ],
+    "top1_score": -18.10127718583566,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T32",
+    "tipo": "tabla",
+    "top5": [
+     "c499",
+     "c498",
+     "c496",
+     "c491",
+     "c497"
+    ],
+    "top1_score": -23.360438253608088,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S01",
+    "tipo": "seccion",
+    "top5": [
+     "c267",
+     "c273",
+     "c245",
+     "c276",
+     "c246"
+    ],
+    "top1_score": -6.124350849044745,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S02",
+    "tipo": "seccion",
+    "top5": [
+     "c1",
+     "c556",
+     "c324",
+     "c350",
+     "c312"
+    ],
+    "top1_score": -16.57072068496972,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S03",
+    "tipo": "seccion",
+    "top5": [
+     "c5",
+     "c540",
+     "c8",
+     "c542",
+     "c155"
+    ],
+    "top1_score": -5.9694961682236,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S04",
+    "tipo": "seccion",
+    "top5": [
+     "c67",
+     "c122",
+     "c8",
+     "c5",
+     "c184"
+    ],
+    "top1_score": -7.634590568820097,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S05",
+    "tipo": "seccion",
+    "top5": [
+     "c11",
+     "c10",
+     "c40",
+     "c9",
+     "c99"
+    ],
+    "top1_score": -8.462054395028872,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S06",
+    "tipo": "seccion",
+    "top5": [
+     "c11",
+     "c507",
+     "c506",
+     "c436",
+     "c324"
+    ],
+    "top1_score": -8.831799381378914,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S07",
+    "tipo": "seccion",
+    "top5": [
+     "c32",
+     "c62",
+     "c33",
+     "c354",
+     "c355"
+    ],
+    "top1_score": -13.754607439997972,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S08",
+    "tipo": "seccion",
+    "top5": [
+     "c100",
+     "c104",
+     "c64",
+     "c142",
+     "c308"
+    ],
+    "top1_score": -7.157912807846567,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S09",
+    "tipo": "seccion",
+    "top5": [
+     "c65",
+     "c64",
+     "c585",
+     "c586",
+     "c584"
+    ],
+    "top1_score": -18.885901222007526,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S10",
+    "tipo": "seccion",
+    "top5": [
+     "c74",
+     "c569",
+     "c575",
+     "c576",
+     "c585"
+    ],
+    "top1_score": -26.86534613849917,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S11",
+    "tipo": "seccion",
+    "top5": [
+     "c80",
+     "c79",
+     "c469",
+     "c94",
+     "c584"
+    ],
+    "top1_score": -20.38937825718061,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S12",
+    "tipo": "seccion",
+    "top5": [
+     "c80",
+     "c584",
+     "c94",
+     "c138",
+     "c467"
+    ],
+    "top1_score": -18.40142315160616,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S13",
+    "tipo": "seccion",
+    "top5": [
+     "c142",
+     "c120",
+     "c308",
+     "c145",
+     "c140"
+    ],
+    "top1_score": -7.286088188877622,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S14",
+    "tipo": "seccion",
+    "top5": [
+     "c120",
+     "c533",
+     "c65",
+     "c117",
+     "c532"
+    ],
+    "top1_score": -14.7550293835993,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S15",
+    "tipo": "seccion",
+    "top5": [
+     "c171",
+     "c167",
+     "c202",
+     "c96",
+     "c73"
+    ],
+    "top1_score": -15.196691332400228,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S16",
+    "tipo": "seccion",
+    "top5": [
+     "c38",
+     "c74",
+     "c569",
+     "c108",
+     "c153"
+    ],
+    "top1_score": -8.777739360031518,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S17",
+    "tipo": "seccion",
+    "top5": [
+     "c175",
+     "c433",
+     "c174",
+     "c544",
+     "c9"
+    ],
+    "top1_score": -21.020000119808895,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S18",
+    "tipo": "seccion",
+    "top5": [
+     "c209",
+     "c208",
+     "c457",
+     "c455",
+     "c11"
+    ],
+    "top1_score": -33.24919977880027,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S19",
+    "tipo": "seccion",
+    "top5": [
+     "c461",
+     "c454",
+     "c458",
+     "c464",
+     "c465"
+    ],
+    "top1_score": -5.168003740547369,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S20",
+    "tipo": "seccion",
+    "top5": [
+     "c448",
+     "c415",
+     "c6",
+     "c511",
+     "c454"
+    ],
+    "top1_score": -8.554013133858156,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S21",
+    "tipo": "seccion",
+    "top5": [
+     "c508",
+     "c509",
+     "c519",
+     "c366",
+     "c364"
+    ],
+    "top1_score": -8.8944757223659,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S22",
+    "tipo": "seccion",
+    "top5": [
+     "c461",
+     "c464",
+     "c460",
+     "c539",
+     "c5"
+    ],
+    "top1_score": -20.507410531420042,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "TR01",
+    "tipo": "trampa",
+    "top5": [
+     "c529",
+     "c501",
+     "c318",
+     "c200",
+     "c475"
+    ],
+    "top1_score": -9.312458105603813,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR02",
+    "tipo": "trampa",
+    "top5": [
+     "c111",
+     "c116",
+     "c418",
+     "c75",
+     "c503"
+    ],
+    "top1_score": -12.191410381651135,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR03",
+    "tipo": "trampa",
+    "top5": [
+     "c110",
+     "c569",
+     "c5",
+     "c63",
+     "c173"
+    ],
+    "top1_score": -12.605759713500428,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR04",
+    "tipo": "trampa",
+    "top5": [
+     "c63",
+     "c176",
+     "c174",
+     "c521",
+     "c13"
+    ],
+    "top1_score": -7.71801181721164,
+    "kw_en_top5": false,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR05",
+    "tipo": "trampa",
+    "top5": [
+     "c339",
+     "c522",
+     "c318",
+     "c296",
+     "c501"
+    ],
+    "top1_score": -6.530796835364501,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR06",
+    "tipo": "trampa",
+    "top5": [
+     "c39",
+     "c109",
+     "c110",
+     "c288",
+     "c579"
+    ],
+    "top1_score": -8.613589862026481,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   }
+  ],
+  "M1": [
+   {
+    "id": "T01",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "10.6.3",
+     "7.3.6",
+     "2.1"
+    ],
+    "top1_score": -21.22553980293536,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T02",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "10.6.3",
+     "7.3.6",
+     "10.5.2"
+    ],
+    "top1_score": -20.627739543909872,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T03",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "3.2.3",
+     "9.6.3",
+     "8.11",
+     "10.7.1"
+    ],
+    "top1_score": -4.584921454359285,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T04",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "9.6.3",
+     "3.1",
+     "3.2.8",
+     "10.5.1"
+    ],
+    "top1_score": -9.013643008946463,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T05",
+    "tipo": "tabla",
+    "top5": [
+     "4.2.2",
+     "4.2.1",
+     "4.3.2",
+     "4.7.2",
+     "4.5"
+    ],
+    "top1_score": -13.308697634939005,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T06",
+    "tipo": "tabla",
+    "top5": [
+     "10.5.2",
+     "2.1",
+     "4.4.4",
+     "4.2.1",
+     "8.2.2"
+    ],
+    "top1_score": -4.501445989491472,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T07",
+    "tipo": "tabla",
+    "top5": [
+     "9.6.4",
+     "2.8",
+     "4.4.4",
+     "4.2.1",
+     "8.13"
+    ],
+    "top1_score": -8.026785588122644,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T08",
+    "tipo": "tabla",
+    "top5": [
+     "4.2.2",
+     "4.5",
+     "4.2.1",
+     "4.7.2",
+     "4.2"
+    ],
+    "top1_score": -21.06537807803266,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T09",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "4.7",
+     "9.6.4",
+     "4.7.2"
+    ],
+    "top1_score": -33.540221403044065,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T10",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "4.3.2",
+     "3.2.5",
+     "5.2.1",
+     "4.5"
+    ],
+    "top1_score": -19.4257520288519,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T11",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "4.3.2",
+     "3.2.5",
+     "5.2.1",
+     "4.5"
+    ],
+    "top1_score": -24.741835282124626,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T12",
+    "tipo": "tabla",
+    "top5": [
+     "4.5",
+     "4.4.1",
+     "4.7",
+     "2.1",
+     "4.3.1"
+    ],
+    "top1_score": -9.166965471906611,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T13",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "4.7.2",
+     "3.2.3",
+     "2.1"
+    ],
+    "top1_score": -14.119921885372696,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T14",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.1",
+     "4.7.2",
+     "4.3.2",
+     "4.7",
+     "7.3.4"
+    ],
+    "top1_score": -9.082693276928826,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T15",
+    "tipo": "tabla",
+    "top5": [
+     "4.7",
+     "4.3.3",
+     "4.5",
+     "4.3.2",
+     "4.4.1"
+    ],
+    "top1_score": -9.344823517396811,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T16",
+    "tipo": "tabla",
+    "top5": [
+     "4.5",
+     "4.3.2",
+     "4.4.1",
+     "4.3.3",
+     "4.7.2"
+    ],
+    "top1_score": -15.123121902403525,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T17",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "3.2.5",
+     "5.2.1",
+     "4.3.2",
+     "10.5.2"
+    ],
+    "top1_score": -9.732365414028433,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T18",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "5.2.1",
+     "3.2.5",
+     "4.3.2",
+     "8.5.1"
+    ],
+    "top1_score": -24.638701816195585,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T19",
+    "tipo": "tabla",
+    "top5": [
+     "5.2.1",
+     "5.2.3",
+     "2.2",
+     "4.2.2",
+     "10.6.3"
+    ],
+    "top1_score": -7.271728673199391,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T20",
+    "tipo": "tabla",
+    "top5": [
+     "5.3.2",
+     "2.1",
+     "7.6",
+     "10.5.3",
+     "8.5.2"
+    ],
+    "top1_score": -6.252628005118021,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T21",
+    "tipo": "tabla",
+    "top5": [
+     "7.6",
+     "8.7",
+     "3.2.3",
+     "5.3.2",
+     "2.1"
+    ],
+    "top1_score": -10.06103005370164,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T22",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "3.2.5",
+     "5.2.1",
+     "4.3.2",
+     "5.2.3"
+    ],
+    "top1_score": -20.23296981320431,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T23",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "5.2.3",
+     "5.2.1",
+     "7.3.1",
+     "7.4.2"
+    ],
+    "top1_score": -14.673593039274518,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T24",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "7.1",
+     "2.3",
+     "5.2.3",
+     "10.7.3"
+    ],
+    "top1_score": -17.405659232479938,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T25",
+    "tipo": "tabla",
+    "top5": [
+     "8.5.3",
+     "8.7",
+     "8.11.2",
+     "2.1",
+     "9.6.4"
+    ],
+    "top1_score": -7.529635339926614,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T26",
+    "tipo": "tabla",
+    "top5": [
+     "8.2.2",
+     "9.3.2",
+     "10.7.4",
+     "8.3",
+     "8.5.3"
+    ],
+    "top1_score": -10.379869556308055,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T27",
+    "tipo": "tabla",
+    "top5": [
+     "8.12",
+     "2.8",
+     "5.2.3",
+     "3.2.3",
+     "3.2.1"
+    ],
+    "top1_score": -16.542812474987382,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T28",
+    "tipo": "tabla",
+    "top5": [
+     "9.5.2",
+     "9.5.1",
+     "9.4",
+     "9.1.2",
+     "9.6.4"
+    ],
+    "top1_score": -15.274859416379531,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T29",
+    "tipo": "tabla",
+    "top5": [
+     "9.4",
+     "9.3.2",
+     "3.2.3",
+     "9.5.2",
+     "9.6.4"
+    ],
+    "top1_score": -9.624326449922041,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T30",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.3",
+     "4.2.1",
+     "9.4",
+     "9.6.3",
+     "3.2.5"
+    ],
+    "top1_score": -8.967977445241896,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T31",
+    "tipo": "tabla",
+    "top5": [
+     "10.4.3",
+     "4.7",
+     "4.7.2",
+     "4.3.2",
+     "10.5.3"
+    ],
+    "top1_score": -14.781509983298125,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T32",
+    "tipo": "tabla",
+    "top5": [
+     "10.6.2",
+     "10.6.3",
+     "10.6.1",
+     "8.9.3",
+     "7.3.4"
+    ],
+    "top1_score": -10.031918402917624,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S01",
+    "tipo": "seccion",
+    "top5": [
+     "9.1",
+     "8.6",
+     "10.7.2",
+     "8.8",
+     "9.2.2"
+    ],
+    "top1_score": -3.58319691409233,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S02",
+    "tipo": "seccion",
+    "top5": [
+     "2.1",
+     "8.11.3",
+     "5.2.1",
+     "10.5.2",
+     "3.2.5"
+    ],
+    "top1_score": -14.945577623030971,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S03",
+    "tipo": "seccion",
+    "top5": [
+     "7.2",
+     "8.5.1",
+     "8.13",
+     "2.2",
+     "7.4.1"
+    ],
+    "top1_score": -3.7708764543769244,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S04",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "7.3.3",
+     "2.2",
+     "4.7.1"
+    ],
+    "top1_score": -4.905081509574107,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S05",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "3.2.2",
+     "10.7.3",
+     "10.4.1",
+     "8.11"
+    ],
+    "top1_score": -5.6767940421617125,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S06",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "5.2.1",
+     "8.13",
+     "8.8",
+     "7.2"
+    ],
+    "top1_score": -5.091064831533693,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S07",
+    "tipo": "seccion",
+    "top5": [
+     "3.2",
+     "8.3",
+     "7.6",
+     "9.1.2",
+     "3.2.6"
+    ],
+    "top1_score": -11.994758229754446,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S08",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "10.4.5",
+     "8.11",
+     "10.4.3",
+     "3.2.9"
+    ],
+    "top1_score": -6.201177688558186,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S09",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "4.2.2",
+     "4.4.5",
+     "4.5",
+     "4.7.2"
+    ],
+    "top1_score": -15.048293520386851,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S10",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.5",
+     "4.4.2",
+     "7.3.5",
+     "5.3.2"
+    ],
+    "top1_score": -19.06359634916135,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S11",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "10.4.3",
+     "4.4.7",
+     "8.7",
+     "7.3.5"
+    ],
+    "top1_score": -15.848510452935772,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S12",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "8.5.3",
+     "4.4.6",
+     "4.5",
+     "4.7"
+    ],
+    "top1_score": -15.072527610195163,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S13",
+    "tipo": "seccion",
+    "top5": [
+     "10.4.5",
+     "5.1",
+     "8.11",
+     "4.3.1",
+     "3.2.9"
+    ],
+    "top1_score": -6.9444161870826075,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S14",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "10.4.5",
+     "4.3.1",
+     "8.11"
+    ],
+    "top1_score": -11.604456065456644,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S15",
+    "tipo": "seccion",
+    "top5": [
+     "7.3.5",
+     "4.5",
+     "10.4.6",
+     "8.4",
+     "4.4.1"
+    ],
+    "top1_score": -11.161040983662803,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S16",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.7.1",
+     "3.2.2",
+     "9.6.4",
+     "5.1"
+    ],
+    "top1_score": -5.216606154196747,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S17",
+    "tipo": "seccion",
+    "top5": [
+     "7.4",
+     "9.5.2",
+     "7.1",
+     "2.3",
+     "10.6.5"
+    ],
+    "top1_score": -23.617565371699577,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S18",
+    "tipo": "seccion",
+    "top5": [
+     "8.1",
+     "10.2",
+     "4.2",
+     "4.4.8",
+     "2.3"
+    ],
+    "top1_score": -22.817329724765266,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S19",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "10.4",
+     "10.4.5",
+     "10.2",
+     "10.4.4"
+    ],
+    "top1_score": -4.3276726557535214,
+    "hit": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S20",
+    "tipo": "seccion",
+    "top5": [
+     "10.1",
+     "10.4.2",
+     "2.2",
+     "4.2.1",
+     "8.1"
+    ],
+    "top1_score": -6.642040131136204,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S21",
+    "tipo": "seccion",
+    "top5": [
+     "10.7.3",
+     "10.4.6",
+     "10.7.2",
+     "7.5",
+     "10.7.4"
+    ],
+    "top1_score": -6.098498940419423,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S22",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "2.2",
+     "8.13",
+     "4.7",
+     "4.7.2"
+    ],
+    "top1_score": -19.23086421410737,
+    "hit": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "TR01",
+    "tipo": "trampa",
+    "top5": [
+     "8.9.3",
+     "8.15",
+     "3.2.2",
+     "7.4.3",
+     "10.4.6"
+    ],
+    "top1_score": -6.8133744556305,
+    "kw_en_top5": false,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR02",
+    "tipo": "trampa",
+    "top5": [
+     "4.3.2",
+     "10.6.5",
+     "4.7.2",
+     "7.3.3",
+     "4.7.1"
+    ],
+    "top1_score": -7.004764055780869,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR03",
+    "tipo": "trampa",
+    "top5": [
+     "4.7.1",
+     "7.3.6",
+     "3.2.9",
+     "2.2",
+     "9.1"
+    ],
+    "top1_score": -6.940607134674583,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR04",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2",
+     "10.3",
+     "7.4.1",
+     "7.4"
+    ],
+    "top1_score": -6.440147756631694,
+    "kw_en_top5": false,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR05",
+    "tipo": "trampa",
+    "top5": [
+     "9.1",
+     "8.9.3",
+     "8.11",
+     "2.8",
+     "2.2"
+    ],
+    "top1_score": -5.961215258388968,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   },
+   {
+    "id": "TR06",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2.2",
+     "7.3.6",
+     "4.7.1",
+     "8.15"
+    ],
+    "top1_score": -5.877837417438476,
+    "kw_en_top5": true,
+    "veredicto": "falso_positivo_senal"
+   }
+  ],
+  "M2": [
+   {
+    "id": "T01",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "10.6.3",
+     "7.3.6",
+     "2.1"
+    ],
+    "top1_score": -21.22553980293536,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T02",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "10.6.3",
+     "7.3.6",
+     "10.5.2"
+    ],
+    "top1_score": -20.627739543909872,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T03",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "3.2.3",
+     "9.6.3",
+     "8.11",
+     "10.7.1"
+    ],
+    "top1_score": -4.584921454359285,
+    "hit": false,
+    "gate": true,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T04",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "9.6.3",
+     "3.1",
+     "3.2.8",
+     "10.5.1"
+    ],
+    "top1_score": -9.013643008946463,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T05",
+    "tipo": "tabla",
+    "top5": [
+     "4.2.2",
+     "4.2.1",
+     "4.3.2",
+     "4.7.2",
+     "4.5"
+    ],
+    "top1_score": -13.308697634939005,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T06",
+    "tipo": "tabla",
+    "top5": [
+     "10.5.2",
+     "2.1",
+     "4.4.4",
+     "4.2.1",
+     "8.2.2"
+    ],
+    "top1_score": -4.501445989491472,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T07",
+    "tipo": "tabla",
+    "top5": [
+     "9.6.4",
+     "2.8",
+     "4.4.4",
+     "4.2.1",
+     "8.13"
+    ],
+    "top1_score": -8.026785588122644,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T08",
+    "tipo": "tabla",
+    "top5": [
+     "4.2.2",
+     "4.5",
+     "4.2.1",
+     "4.7.2",
+     "4.2"
+    ],
+    "top1_score": -21.06537807803266,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T09",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "4.7",
+     "9.6.4",
+     "4.7.2"
+    ],
+    "top1_score": -33.540221403044065,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T10",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "4.3.2",
+     "3.2.5",
+     "5.2.1",
+     "4.5"
+    ],
+    "top1_score": -19.4257520288519,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T11",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "4.3.2",
+     "3.2.5",
+     "5.2.1",
+     "4.5"
+    ],
+    "top1_score": -24.741835282124626,
+    "hit": false,
+    "gate": true,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T12",
+    "tipo": "tabla",
+    "top5": [
+     "4.5",
+     "4.4.1",
+     "4.7",
+     "2.1",
+     "4.3.1"
+    ],
+    "top1_score": -9.166965471906611,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T13",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "4.3.1",
+     "4.7.2",
+     "3.2.3",
+     "2.1"
+    ],
+    "top1_score": -14.119921885372696,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T14",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.1",
+     "4.7.2",
+     "4.3.2",
+     "4.7",
+     "7.3.4"
+    ],
+    "top1_score": -9.082693276928826,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T15",
+    "tipo": "tabla",
+    "top5": [
+     "4.7",
+     "4.3.3",
+     "4.5",
+     "4.3.2",
+     "4.4.1"
+    ],
+    "top1_score": -9.344823517396811,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T16",
+    "tipo": "tabla",
+    "top5": [
+     "4.5",
+     "4.3.2",
+     "4.4.1",
+     "4.3.3",
+     "4.7.2"
+    ],
+    "top1_score": -15.123121902403525,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T17",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "3.2.5",
+     "5.2.1",
+     "4.3.2",
+     "10.5.2"
+    ],
+    "top1_score": -9.732365414028433,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T18",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "5.2.1",
+     "3.2.5",
+     "4.3.2",
+     "8.5.1"
+    ],
+    "top1_score": -24.638701816195585,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T19",
+    "tipo": "tabla",
+    "top5": [
+     "5.2.1",
+     "5.2.3",
+     "2.2",
+     "4.2.2",
+     "10.6.3"
+    ],
+    "top1_score": -7.271728673199391,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T20",
+    "tipo": "tabla",
+    "top5": [
+     "5.3.2",
+     "2.1",
+     "7.6",
+     "10.5.3",
+     "8.5.2"
+    ],
+    "top1_score": -6.252628005118021,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T21",
+    "tipo": "tabla",
+    "top5": [
+     "7.6",
+     "8.7",
+     "3.2.3",
+     "5.3.2",
+     "2.1"
+    ],
+    "top1_score": -10.06103005370164,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T22",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "3.2.5",
+     "5.2.1",
+     "4.3.2",
+     "5.2.3"
+    ],
+    "top1_score": -20.23296981320431,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T23",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "5.2.3",
+     "5.2.1",
+     "7.3.1",
+     "7.4.2"
+    ],
+    "top1_score": -14.673593039274518,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T24",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "7.1",
+     "2.3",
+     "5.2.3",
+     "10.7.3"
+    ],
+    "top1_score": -17.405659232479938,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T25",
+    "tipo": "tabla",
+    "top5": [
+     "8.5.3",
+     "8.7",
+     "8.11.2",
+     "2.1",
+     "9.6.4"
+    ],
+    "top1_score": -7.529635339926614,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T26",
+    "tipo": "tabla",
+    "top5": [
+     "8.2.2",
+     "9.3.2",
+     "10.7.4",
+     "8.3",
+     "8.5.3"
+    ],
+    "top1_score": -10.379869556308055,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T27",
+    "tipo": "tabla",
+    "top5": [
+     "8.12",
+     "2.8",
+     "5.2.3",
+     "3.2.3",
+     "3.2.1"
+    ],
+    "top1_score": -16.542812474987382,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T28",
+    "tipo": "tabla",
+    "top5": [
+     "9.5.2",
+     "9.5.1",
+     "9.4",
+     "9.1.2",
+     "9.6.4"
+    ],
+    "top1_score": -15.274859416379531,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T29",
+    "tipo": "tabla",
+    "top5": [
+     "9.4",
+     "9.3.2",
+     "3.2.3",
+     "9.5.2",
+     "9.6.4"
+    ],
+    "top1_score": -9.624326449922041,
+    "hit": true,
+    "gate": false,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T30",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.3",
+     "4.2.1",
+     "9.4",
+     "9.6.3",
+     "3.2.5"
+    ],
+    "top1_score": -8.967977445241896,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T31",
+    "tipo": "tabla",
+    "top5": [
+     "10.4.3",
+     "4.7",
+     "4.7.2",
+     "4.3.2",
+     "10.5.3"
+    ],
+    "top1_score": -14.781509983298125,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T32",
+    "tipo": "tabla",
+    "top5": [
+     "10.6.2",
+     "10.6.3",
+     "10.6.1",
+     "8.9.3",
+     "7.3.4"
+    ],
+    "top1_score": -10.031918402917624,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S01",
+    "tipo": "seccion",
+    "top5": [
+     "9.1",
+     "8.6",
+     "10.7.2",
+     "8.8",
+     "9.2.2"
+    ],
+    "top1_score": -3.58319691409233,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S02",
+    "tipo": "seccion",
+    "top5": [
+     "2.1",
+     "8.11.3",
+     "5.2.1",
+     "10.5.2",
+     "3.2.5"
+    ],
+    "top1_score": -14.945577623030971,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S03",
+    "tipo": "seccion",
+    "top5": [
+     "7.2",
+     "8.5.1",
+     "8.13",
+     "2.2",
+     "7.4.1"
+    ],
+    "top1_score": -3.7708764543769244,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S04",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "7.3.3",
+     "2.2",
+     "4.7.1"
+    ],
+    "top1_score": -4.905081509574107,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S05",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "3.2.2",
+     "10.7.3",
+     "10.4.1",
+     "8.11"
+    ],
+    "top1_score": -5.6767940421617125,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S06",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "5.2.1",
+     "8.13",
+     "8.8",
+     "7.2"
+    ],
+    "top1_score": -5.091064831533693,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S07",
+    "tipo": "seccion",
+    "top5": [
+     "3.2",
+     "8.3",
+     "7.6",
+     "9.1.2",
+     "3.2.6"
+    ],
+    "top1_score": -11.994758229754446,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S08",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "10.4.5",
+     "8.11",
+     "10.4.3",
+     "3.2.9"
+    ],
+    "top1_score": -6.201177688558186,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S09",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "4.2.2",
+     "4.4.5",
+     "4.5",
+     "4.7.2"
+    ],
+    "top1_score": -15.048293520386851,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S10",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.5",
+     "4.4.2",
+     "7.3.5",
+     "5.3.2"
+    ],
+    "top1_score": -19.06359634916135,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S11",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "10.4.3",
+     "4.4.7",
+     "8.7",
+     "7.3.5"
+    ],
+    "top1_score": -15.848510452935772,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S12",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "8.5.3",
+     "4.4.6",
+     "4.5",
+     "4.7"
+    ],
+    "top1_score": -15.072527610195163,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S13",
+    "tipo": "seccion",
+    "top5": [
+     "10.4.5",
+     "5.1",
+     "8.11",
+     "4.3.1",
+     "3.2.9"
+    ],
+    "top1_score": -6.9444161870826075,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S14",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "10.4.5",
+     "4.3.1",
+     "8.11"
+    ],
+    "top1_score": -11.604456065456644,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S15",
+    "tipo": "seccion",
+    "top5": [
+     "7.3.5",
+     "4.5",
+     "10.4.6",
+     "8.4",
+     "4.4.1"
+    ],
+    "top1_score": -11.161040983662803,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S16",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.7.1",
+     "3.2.2",
+     "9.6.4",
+     "5.1"
+    ],
+    "top1_score": -5.216606154196747,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S17",
+    "tipo": "seccion",
+    "top5": [
+     "7.4",
+     "9.5.2",
+     "7.1",
+     "2.3",
+     "10.6.5"
+    ],
+    "top1_score": -23.617565371699577,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S18",
+    "tipo": "seccion",
+    "top5": [
+     "8.1",
+     "10.2",
+     "4.2",
+     "4.4.8",
+     "2.3"
+    ],
+    "top1_score": -22.817329724765266,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S19",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "10.4",
+     "10.4.5",
+     "10.2",
+     "10.4.4"
+    ],
+    "top1_score": -4.3276726557535214,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S20",
+    "tipo": "seccion",
+    "top5": [
+     "10.1",
+     "10.4.2",
+     "2.2",
+     "4.2.1",
+     "8.1"
+    ],
+    "top1_score": -6.642040131136204,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S21",
+    "tipo": "seccion",
+    "top5": [
+     "10.7.3",
+     "10.4.6",
+     "10.7.2",
+     "7.5",
+     "10.7.4"
+    ],
+    "top1_score": -6.098498940419423,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S22",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "2.2",
+     "8.13",
+     "4.7",
+     "4.7.2"
+    ],
+    "top1_score": -19.23086421410737,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "TR01",
+    "tipo": "trampa",
+    "top5": [
+     "8.9.3",
+     "8.15",
+     "3.2.2",
+     "7.4.3",
+     "10.4.6"
+    ],
+    "top1_score": -6.8133744556305,
+    "kw_en_top5": false,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR02",
+    "tipo": "trampa",
+    "top5": [
+     "4.3.2",
+     "10.6.5",
+     "4.7.2",
+     "7.3.3",
+     "4.7.1"
+    ],
+    "top1_score": -7.004764055780869,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR03",
+    "tipo": "trampa",
+    "top5": [
+     "4.7.1",
+     "7.3.6",
+     "3.2.9",
+     "2.2",
+     "9.1"
+    ],
+    "top1_score": -6.940607134674583,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR04",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2",
+     "10.3",
+     "7.4.1",
+     "7.4"
+    ],
+    "top1_score": -6.440147756631694,
+    "kw_en_top5": false,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR05",
+    "tipo": "trampa",
+    "top5": [
+     "9.1",
+     "8.9.3",
+     "8.11",
+     "2.8",
+     "2.2"
+    ],
+    "top1_score": -5.961215258388968,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR06",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2.2",
+     "7.3.6",
+     "4.7.1",
+     "8.15"
+    ],
+    "top1_score": -5.877837417438476,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   }
+  ],
+  "M3": [
+   {
+    "id": "T01",
+    "tipo": "tabla",
+    "top5": [
+     "tab-3.1-27",
+     "4.3.2",
+     "tab-4.3-41",
+     "4.3.1",
+     "10.6.3"
+    ],
+    "top1_score": -22.50794931828936,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T02",
+    "tipo": "tabla",
+    "top5": [
+     "tab-3.1-27",
+     "4.3.2",
+     "tab-4.3-41",
+     "4.3.1",
+     "10.6.3"
+    ],
+    "top1_score": -23.47026517128912,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T03",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "3.2.3",
+     "tab-9.4-176",
+     "9.6.3",
+     "8.11"
+    ],
+    "top1_score": -5.024631158066473,
+    "hit": false,
+    "gate": true,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T04",
+    "tipo": "tabla",
+    "top5": [
+     "tab-3.5-34",
+     "3.2.5",
+     "9.6.3",
+     "3.2.8",
+     "3.1"
+    ],
+    "top1_score": -17.755944904914024,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T05",
+    "tipo": "tabla",
+    "top5": [
+     "4.2.2",
+     "tab-4.2-40",
+     "4.2.1",
+     "tab-4.1-39",
+     "4.7.2"
+    ],
+    "top1_score": -13.787254138899856,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T06",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.1-39",
+     "tab-4.2-40",
+     "tab-9.4-176",
+     "4.4.4",
+     "4.2.1"
+    ],
+    "top1_score": -12.037568864541626,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T07",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.1-39",
+     "9.6.4",
+     "tab-4.2-40",
+     "2.8",
+     "4.4.4"
+    ],
+    "top1_score": -9.60054197316737,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T08",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.2-40",
+     "4.2.2",
+     "4.5",
+     "4.2.1",
+     "4.7.2"
+    ],
+    "top1_score": -22.49676909830279,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T09",
+    "tipo": "tabla",
+    "top5": [
+     "4.3.2",
+     "tab-4.3-41",
+     "tab-3.1-27",
+     "4.3.1",
+     "tab-4.4-42"
+    ],
+    "top1_score": -30.091166822545258,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T10",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "2.1",
+     "tab-4.5-43",
+     "tab-8.1-105",
+     "tab-5.1-64"
+    ],
+    "top1_score": -23.22971760057594,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T11",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "2.1",
+     "tab-4.5-43",
+     "tab-8.2-107",
+     "tab-x-31"
+    ],
+    "top1_score": -23.916272702766307,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T12",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "4.5",
+     "4.4.1",
+     "tab-4.5-43",
+     "4.7"
+    ],
+    "top1_score": -11.025381073729566,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T13",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "4.3.2",
+     "4.3.1",
+     "tab-4.3-41",
+     "4.7.2"
+    ],
+    "top1_score": -14.818292177737373,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T14",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "4.3.1",
+     "4.7.2",
+     "4.3.2",
+     "tab-4.5-43"
+    ],
+    "top1_score": -14.884221436800509,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T15",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.4-42",
+     "tab-4.5-43",
+     "4.7",
+     "4.3.3",
+     "4.5"
+    ],
+    "top1_score": -19.240051923191057,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T16",
+    "tipo": "tabla",
+    "top5": [
+     "tab-4.5-43",
+     "4.5",
+     "tab-4.4-42",
+     "4.3.2",
+     "tab-4.7-53"
+    ],
+    "top1_score": -17.160237417275884,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T17",
+    "tipo": "tabla",
+    "top5": [
+     "3.2.5",
+     "tab-4.2-40",
+     "2.1",
+     "tab-8.2-107",
+     "5.2.1"
+    ],
+    "top1_score": -7.211440052300375,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T18",
+    "tipo": "tabla",
+    "top5": [
+     "tab-5.1-64",
+     "5.2.1",
+     "tab-4.2-40",
+     "2.1",
+     "tab-4.4-42"
+    ],
+    "top1_score": -26.827201560423003,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T19",
+    "tipo": "tabla",
+    "top5": [
+     "5.2.1",
+     "tab-5.1-64",
+     "5.2.3",
+     "2.2",
+     "4.2.2"
+    ],
+    "top1_score": -7.165845261906879,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T20",
+    "tipo": "tabla",
+    "top5": [
+     "tab-5.3-68",
+     "5.3.2",
+     "7.6",
+     "tab-4.2-40",
+     "8.5.2"
+    ],
+    "top1_score": -14.263183173314975,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T21",
+    "tipo": "tabla",
+    "top5": [
+     "tab-5.3-68",
+     "7.6",
+     "8.7",
+     "5.3.2",
+     "3.2.3"
+    ],
+    "top1_score": -16.34075640532986,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T22",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "tab-4.5-43",
+     "3.2.5",
+     "tab-8.2-107",
+     "tab-x-31"
+    ],
+    "top1_score": -15.479989095646843,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "T23",
+    "tipo": "tabla",
+    "top5": [
+     "2.1",
+     "tab-4.5-43",
+     "tab-10.1-180",
+     "tab-7.1-84",
+     "7.3.1"
+    ],
+    "top1_score": -11.887636621793606,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T24",
+    "tipo": "tabla",
+    "top5": [
+     "7.1",
+     "2.3",
+     "2.1",
+     "tab-7.1-84",
+     "5.2.3"
+    ],
+    "top1_score": -17.49142723823416,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T25",
+    "tipo": "tabla",
+    "top5": [
+     "tab-8.1-105",
+     "8.5.3",
+     "tab-8.3-109",
+     "tab-x-9",
+     "8.7"
+    ],
+    "top1_score": -13.243874560719444,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T26",
+    "tipo": "tabla",
+    "top5": [
+     "tab-8.3-109",
+     "8.2.2",
+     "tab-9.2-148",
+     "9.3.2",
+     "10.7.4"
+    ],
+    "top1_score": -12.826100875694205,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T27",
+    "tipo": "tabla",
+    "top5": [
+     "tab-8.4-138",
+     "8.12",
+     "2.8",
+     "9.5.2",
+     "9.3.2"
+    ],
+    "top1_score": -20.236830018998546,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T28",
+    "tipo": "tabla",
+    "top5": [
+     "tab-9.3-167",
+     "9.5.2",
+     "9.4",
+     "tab-9.1-146",
+     "9.5.1"
+    ],
+    "top1_score": -27.607013378389258,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T29",
+    "tipo": "tabla",
+    "top5": [
+     "9.4",
+     "tab-9.3-167",
+     "9.3.2",
+     "3.2.3",
+     "9.5.2"
+    ],
+    "top1_score": -10.573546398106206,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T30",
+    "tipo": "tabla",
+    "top5": [
+     "tab-9.4-176",
+     "3.2.3",
+     "4.2.1",
+     "9.4",
+     "9.6.3"
+    ],
+    "top1_score": -9.737025383323429,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T31",
+    "tipo": "tabla",
+    "top5": [
+     "tab-10.3-187",
+     "10.4.3",
+     "4.7",
+     "tab-4.4-42",
+     "4.7.2"
+    ],
+    "top1_score": -17.96427835271714,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "T32",
+    "tipo": "tabla",
+    "top5": [
+     "tab-10.4-195",
+     "tab-10.5-196",
+     "10.6.2",
+     "10.6.3",
+     "10.6.1"
+    ],
+    "top1_score": -25.963278246039774,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S01",
+    "tipo": "seccion",
+    "top5": [
+     "9.1",
+     "8.6",
+     "10.7.2",
+     "9.2.2",
+     "8.8"
+    ],
+    "top1_score": -4.200032804081066,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S02",
+    "tipo": "seccion",
+    "top5": [
+     "2.1",
+     "tab-4.5-43",
+     "8.11.3",
+     "tab-4.2-40",
+     "tab-x-7"
+    ],
+    "top1_score": -14.26119190862978,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S03",
+    "tipo": "seccion",
+    "top5": [
+     "8.13",
+     "8.5.1",
+     "7.2",
+     "2.2",
+     "tab-2.1-16"
+    ],
+    "top1_score": -4.517727951599327,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S04",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "7.3.3",
+     "2.2",
+     "4.7.1"
+    ],
+    "top1_score": -5.843927690648146,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S05",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "3.2.2",
+     "10.7.3",
+     "10.4.1",
+     "8.11"
+    ],
+    "top1_score": -6.194071521352325,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S06",
+    "tipo": "seccion",
+    "top5": [
+     "2.3",
+     "5.2.1",
+     "8.13",
+     "8.8",
+     "8.2.2"
+    ],
+    "top1_score": -5.553569985998923,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S07",
+    "tipo": "seccion",
+    "top5": [
+     "3.2",
+     "8.3",
+     "7.6",
+     "3.2.6",
+     "9.1.2"
+    ],
+    "top1_score": -12.867340862858324,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S08",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "tab-x-11",
+     "10.4.5",
+     "8.11",
+     "10.4.3"
+    ],
+    "top1_score": -7.592652979671397,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S09",
+    "tipo": "seccion",
+    "top5": [
+     "4.1",
+     "4.2.2",
+     "4.4.5",
+     "4.5",
+     "4.7.2"
+    ],
+    "top1_score": -16.9148428786306,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S10",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.5",
+     "4.4.2",
+     "7.3.5",
+     "5.3.2"
+    ],
+    "top1_score": -21.289177111406964,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S11",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "10.4.3",
+     "tab-x-8",
+     "4.4.7",
+     "7.3.5"
+    ],
+    "top1_score": -17.573228726676074,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S12",
+    "tipo": "seccion",
+    "top5": [
+     "4.4.1",
+     "8.5.3",
+     "4.4.6",
+     "4.5",
+     "4.7"
+    ],
+    "top1_score": -17.4958111629543,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S13",
+    "tipo": "seccion",
+    "top5": [
+     "10.4.5",
+     "tab-x-11",
+     "5.1",
+     "8.11",
+     "tab-x-8"
+    ],
+    "top1_score": -7.909477182701439,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S14",
+    "tipo": "seccion",
+    "top5": [
+     "5.1",
+     "4.1",
+     "tab-x-8",
+     "10.4.5",
+     "tab-x-11"
+    ],
+    "top1_score": -12.437106402381927,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S15",
+    "tipo": "seccion",
+    "top5": [
+     "7.3.5",
+     "4.5",
+     "10.4.6",
+     "tab-4.4-42",
+     "4.4.1"
+    ],
+    "top1_score": -11.552081722424912,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S16",
+    "tipo": "seccion",
+    "top5": [
+     "4.3.2",
+     "4.7.1",
+     "3.2.2",
+     "9.6.4",
+     "tab-x-8"
+    ],
+    "top1_score": -5.75635454730383,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S17",
+    "tipo": "seccion",
+    "top5": [
+     "7.4",
+     "9.5.2",
+     "tab-x-9",
+     "tab-9.3-167",
+     "7.1"
+    ],
+    "top1_score": -23.705540029222615,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S18",
+    "tipo": "seccion",
+    "top5": [
+     "8.1",
+     "10.2",
+     "4.2",
+     "4.4.8",
+     "2.3"
+    ],
+    "top1_score": -24.548148893560526,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S19",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "10.4",
+     "10.4.5",
+     "10.2",
+     "10.4.4"
+    ],
+    "top1_score": -4.781786509236194,
+    "hit": false,
+    "gate": false,
+    "veredicto": "fn_recuperacion"
+   },
+   {
+    "id": "S20",
+    "tipo": "seccion",
+    "top5": [
+     "10.1",
+     "10.4.2",
+     "tab-10.1-180",
+     "2.2",
+     "tab-10.1-180"
+    ],
+    "top1_score": -6.805122917453135,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S21",
+    "tipo": "seccion",
+    "top5": [
+     "tab-x-12",
+     "10.7.3",
+     "10.4.6",
+     "10.7.2",
+     "7.5"
+    ],
+    "top1_score": -8.68811102067215,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "S22",
+    "tipo": "seccion",
+    "top5": [
+     "10.3",
+     "2.2",
+     "tab-x-11",
+     "8.13",
+     "4.7"
+    ],
+    "top1_score": -20.39880796300629,
+    "hit": true,
+    "gate": true,
+    "veredicto": "acierto"
+   },
+   {
+    "id": "TR01",
+    "tipo": "trampa",
+    "top5": [
+     "8.9.3",
+     "8.15",
+     "7.4.3",
+     "3.2.2",
+     "10.4.6"
+    ],
+    "top1_score": -7.867743705755299,
+    "kw_en_top5": false,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR02",
+    "tipo": "trampa",
+    "top5": [
+     "10.6.5",
+     "4.7.2",
+     "7.3.3",
+     "4.3.2",
+     "4.7.1"
+    ],
+    "top1_score": -7.733958548210449,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR03",
+    "tipo": "trampa",
+    "top5": [
+     "4.7.1",
+     "7.3.6",
+     "3.2.9",
+     "2.2",
+     "9.1"
+    ],
+    "top1_score": -7.4561910012675465,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR04",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2",
+     "10.3",
+     "7.4.1",
+     "3.2.2"
+    ],
+    "top1_score": -6.641819189294278,
+    "kw_en_top5": false,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR05",
+    "tipo": "trampa",
+    "top5": [
+     "9.1",
+     "8.9.3",
+     "8.11",
+     "2.8",
+     "2.2"
+    ],
+    "top1_score": -6.450676978463479,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   },
+   {
+    "id": "TR06",
+    "tipo": "trampa",
+    "top5": [
+     "3.2.9",
+     "3.2.2",
+     "7.3.6",
+     "4.7.1",
+     "8.15"
+    ],
+    "top1_score": -6.791229853834914,
+    "kw_en_top5": true,
+    "veredicto": "abstencion_correcta"
+   }
+  ]
+ },
+ "fallos_banco": []
+}
